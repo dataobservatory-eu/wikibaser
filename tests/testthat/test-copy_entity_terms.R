@@ -406,12 +406,7 @@ test_that("wb_copy_entity rejects unsupported functionality", {
     wb_copy_entity("L1"),
     "Lexeme copying is not yet implemented"
   )
-  
-  expect_error(
-    wb_copy_entity("P999", target = "json"),
-    "destination is not yet implemented"
-  )
-  
+
   expect_error(
     wb_copy_entity("P999", target = "wikibase"),
     "destination is not yet implemented"

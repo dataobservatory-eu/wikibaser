@@ -34,18 +34,25 @@
 #'
 #' @details
 #' CSV output is a wide relational projection containing one row
-#' per entity, with language-specific descriptive columns and
-#' mapped property columns. Datatypes are omitted.
+#' per entity, with language-specific descriptive columns.
+#' Datatypes are omitted.
 #'
-#' JSON output is intended to preserve the nested Wikibase
-#' representation required for entity creation or editing.
+#' JSON output preserves the nested Wikibase representation of the
+#' selected metadata, including individual aliases and the datatype
+#' required for property creation.
 #'
-#' Currently, only CSV previews of labels, descriptions and
-#' aliases are implemented for items and properties.
+#' The JSON representation contains the proposed entity data payload,
+#' not the complete API request. Source and target identifiers,
+#' authentication credentials and API endpoints are not included.
 #'
-#' @returns For CSV output, a one-row tibble containing the
-#'   selected metadata. If `path` is supplied, the tibble is
-#'   also written to a CSV file.
+#' Currently, CSV and JSON previews of labels, descriptions and
+#' aliases are implemented for items and properties. Neither
+#' destination modifies the target repository.
+#'
+#' @returns For CSV output, a one-row tibble containing the selected
+#'   metadata. For JSON output, a character string of class `json`
+#'   containing the nested entity data payload.
+#'   If `path` is supplied, the result is also written to a file.
 #'
 #' @seealso [wb_get_entity()], [wb_entity_description()],
 #'   [wb_entity_assertions()], [wb_login()]
@@ -62,6 +69,13 @@
 #'   further_languages = c("hu", "nl"),
 #'   mode = "label_description_alias",
 #'   target = "csv",
+#'   source_path = source_path
+#' )
+#'
+#' wb_copy_entity(
+#'   source_id = "Q42",
+#'   mode = "label_description_alias",
+#'   target = "json",
 #'   source_path = source_path
 #' )
 wb_copy_entity <- function(
@@ -145,7 +159,7 @@ wb_copy_entity <- function(
   }
   
   # Check the currently implemented functionality.
-  if (target != "csv") {
+  if (target == "wikibase") {
     cli::cli_abort("The {.val {target}} destination is not yet implemented.")
   }
   
@@ -179,8 +193,12 @@ wb_copy_entity <- function(
   
   # TODO: Validate against the target repository, if available.
   # TODO: Transform selected statements using the mapping.
-  # TODO: Export the JSON payload.
   # TODO: Create or update the target entity.
+  
+  # Export the nested JSON payload.
+  if (target == "json") {
+    return(copy_entity_json(payload = payload, path = path))
+  }
   
   # Create the wide relational preview.
   result <- copy_entity_preview(

@@ -5,7 +5,8 @@
 
 <!-- badges: start -->
 
-[![dataobservatory](https://img.shields.io/badge/ecosystem-dataobservatory.eu-3EA135.svg)](https://dataobservatory.eu/)
+[![REPREX](https://img.shields.io/badge/technology-reprex-4EC0E4.svg)](https://reprex.nl/)
+[![dataobservatory](https://img.shields.io/badge/ecosystem-dataobservatory.eu-3EA135.svg)](https://github.com/dataobservatory-eu/)
 [![lifecycle](https://lifecycle.r-lib.org/articles/figures/lifecycle-experimental.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![Project Status:
 WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
@@ -89,20 +90,20 @@ tracker](https://github.com/dataobservatory-eu/wikibaser/issues).
 
 ``` r
 citation("wikibaser")
-#> Warning in citation("wikibaser"): could not determine year for 'wikibaser' from
-#> package DESCRIPTION file
 #> To cite package 'wikibaser' in publications use:
 #> 
-#>   Antal D (????). _wikibaser: Tools for MediaWiki, Wikibase and
-#>   Wikidata Federation_. R package version 0.0.2,
-#>   <https://wikibaser.dataobservatory.eu/>.
+#>   Antal, D. (2026). wikibaser: Tools for MediaWiki, Wikibase and
+#>   Wikidata Federation. R package version 0.0.2. Reprex B.V.
+#>   https://doi.org/10.5281/zenodo.24513101
 #> 
 #> A BibTeX entry for LaTeX users is
 #> 
-#>   @Manual{,
+#>   @Manual{wikibaser2026,
 #>     title = {wikibaser: Tools for MediaWiki, Wikibase and Wikidata Federation},
 #>     author = {Daniel Antal},
+#>     year = {2026},
+#>     organisation = {Reprex B.V.},
 #>     note = {R package version 0.0.2},
-#>     url = {https://wikibaser.dataobservatory.eu/},
+#>     doi = {10.5281/zenodo.24513101},
 #>   }
 ```

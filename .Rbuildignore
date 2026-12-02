@@ -12,3 +12,4 @@
 ^not_included$
 ^doc$
 ^Meta$
+^prompt\.md$

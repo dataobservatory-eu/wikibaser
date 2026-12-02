@@ -7,7 +7,7 @@
 #' @param file Path to a file on the local filesystem to be uploaded.
 #'
 #' @returns Invisibly returns the normalized path to `file`.
-#'
+#' @keywords internal
 #' @noRd
 check_upload_file <- function(file) {
   if (!is.character(file) || length(file) != 1L || is.na(file)) {

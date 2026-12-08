@@ -1,45 +1,51 @@
-# wikibaser 0.0.21
+# wikibaser 0.0.3
 
-### Entity and statement creation
+## Entity and statement creation
 
-* Added `wb_create_entity()` for preparing and creating Wikibase
-  items and properties with multilingual metadata.
-* Added `wb_create_statement()` for preparing and creating
-  string, external identifier, URL and Commons media statements.
-* Added JSON previews for entity and statement creation.
+* Added `wb_create_entity()` for creating items and properties
+  with multilingual metadata.
+* Added `wb_create_statement()` for creating string, external
+  identifier, URL and Commons media statements.
+* Added reviewable JSON previews for entity and statement creation.
 
-### Entity translation
+## Entity translation
 
 * Added `wb_translate_entity()` for updating labels, descriptions
   and aliases independently of semantic statements.
 * Added JSON previews for linguistic metadata updates.
-* Added validation of translation arguments, alias deduplication
-  and preservation of multilingual Unicode text.
 
-### Bounded federation
+## Bounded federation
 
-* Added `wb_federate_property()` for reviewed property
+* Added `wb_federate_property()` for establishing reviewed property
   correspondences between independently governed Wikibase
-  repositories, using `owl:equivalentProperty`.
-* Added strict validation of datatypes and mandatory labels
-  in selected languages.
-* Made descriptions optional, while requiring matching
-  descriptions or their mutual absence for existing properties.
-* Added detection of existing equivalence statements to avoid
+  repositories using `owl:equivalentProperty`.
+* Added strict validation of datatypes, mandatory labels and
+  optional descriptions in selected languages.
+* Added detection of existing equivalence statements to prevent
   duplicate statement creation.
-* Introduced simulated item (RID) and property (SID) identifier
-  syntax for JSON previews, distinct from live Wikibase identifiers.
+* Introduced simulated item (RID) and property (SID) identifiers
+  for JSON previews without modifying live repositories.
 
-### Local entity retrieval
+## Local entity retrieval
 
-* `wb_get_entity()` and `wb_entity_description()` now accept a
-  `path` argument for direct retrieval from local entity JSON files,
-  without authentication, cache manifests or API requests.
-* Local retrieval preserves the original JSON response and supports
-  reproducible offline analysis independently of cache management.
-* Added tests for direct local retrieval, byte-for-byte JSON
-  preservation, missing files and multilingual metadata extraction.
-  
+* `wb_get_entity()` and `wb_entity_description()` now support
+  direct retrieval from local entity JSON files, independently
+  of authentication, API requests and cache management.
+* Local retrieval preserves the original JSON response.
+
+## Error handling and testing
+
+* Improved structured Wikibase API error reporting, including
+  identification of conflicting property labels.
+* Extended deterministic offline tests for entity creation,
+  translation, statement creation and property federation.
+
+## Documentation
+
+* Added a property federation vignette accompanying the
+  Bounded Federation working paper.
+* Extended the pkgdown reference and article index.
+
 # wikibaser 0.0.2
 
 ## Entity retrieval and caching
@@ -48,9 +54,8 @@
   through the `wbgetentities` MediaWiki Action API module.
 * Added `wb_entity_cache()` for persistent, repository-specific
   caching of original JSON responses.
-* onfigurable cache freshness and retrieval policies,
-  including offline retrieval and fallback to cached responses, 
-  cache validation.
+* Added configurable cache freshness, retrieval policies,
+  offline retrieval, cache fallback and validation.
 
 ## Entity descriptions and assertions
 
@@ -80,4 +85,3 @@
   `wb_upload_file()`.
 * Added internal helpers for session and upload file validation.
 * Established the initial package structure and development workflow.
-

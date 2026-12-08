@@ -1,18 +1,30 @@
-# Validation tests ------------------------------------------------
-test_that("wb_create_entity rejects invalid sessions", {
+# Session validation -----------------------------------------------
+
+test_that("wb_create_entity rejects invalid live sessions", {
   expect_error(
     wb_create_entity(
       session = NULL,
-      labels = c(en = "title")
+      labels = c(en = "title"),
+      target = "wikibase"
     )
   )
-
+  
   expect_error(
     wb_create_entity(
       session = list(),
-      labels = c(en = "title")
+      labels = c(en = "title"),
+      target = "wikibase"
     )
   )
+})
+
+test_that("wb_create_entity permits JSON output without a session", {
+  result <- wb_create_entity(
+    labels = c(en = "title")
+  )
+  
+  expect_s3_class(result, "json")
+  expect_true(jsonlite::validate(result))
 })
 
 test_that("wb_create_entity rejects invalid entity types", {

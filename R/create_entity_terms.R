@@ -17,20 +17,20 @@
 #' @noRd
 create_entity_terms <- function(x, argument) {
   if (!is.character(x) || !length(x) ||
-      is.null(names(x)) || anyNA(names(x)) ||
-      any(!nzchar(trimws(names(x)))) ||
-      anyDuplicated(names(x)) ||
-      anyNA(x) || any(!nzchar(trimws(x)))) {
+    is.null(names(x)) || anyNA(names(x)) ||
+    any(!nzchar(trimws(names(x)))) ||
+    anyDuplicated(names(x)) ||
+    anyNA(x) || any(!nzchar(trimws(x)))) {
     abort_argument(
       argument,
       "Expected a non-empty character vector named by language."
     )
   }
-  
+
   result <- lapply(seq_along(x), function(i) {
     list(language = names(x)[i], value = unname(x[i]))
   })
-  
+
   names(result) <- names(x)
   result
 }

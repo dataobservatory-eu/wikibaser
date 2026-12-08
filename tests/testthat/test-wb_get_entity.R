@@ -85,7 +85,7 @@ test_that("wb_get_entity rejects invalid identifiers", {
     "", NA_character_, NULL, 42, "Q0", "P0",
     "Q01", "q42", "invalid", c("Q42", "Q43")
   )
-  
+
   for (id in invalid_ids) {
     expect_error(
       wb_get_entity(id),
@@ -100,7 +100,7 @@ test_that("wb_get_entity rejects invalid local paths", {
     "", NA_character_, 42,
     tempfile(), c(tempdir(), tempdir())
   )
-  
+
   for (path in invalid_paths) {
     expect_error(
       wb_get_entity("Q42", path = path),
@@ -113,7 +113,7 @@ test_that("wb_get_entity rejects invalid local paths", {
 test_that("wb_get_entity rejects invalid retrieval options", {
   expect_error(wb_get_entity("Q42", as = "invalid"))
   expect_error(wb_get_entity("Q42", policy = "invalid"))
-  
+
   expect_error(
     wb_get_entity("Q42", policy = "cache-only"),
     "requires an entity cache"
@@ -123,7 +123,7 @@ test_that("wb_get_entity rejects invalid retrieval options", {
 test_that("wb_get_entity reports a cache miss", {
   cache <- wb_entity_cache(path = tempfile())
   on.exit(unlink(cache$path, recursive = TRUE), add = TRUE)
-  
+
   expect_error(
     wb_get_entity("Q42", cache = cache, policy = "cache-only"),
     class = "wikibaser_cache_miss"
@@ -137,15 +137,15 @@ test_that("wb_get_entity warns about stale cached responses", {
     max_age_hours = 0
   )
   on.exit(unlink(cache$path, recursive = TRUE), add = TRUE)
-  
+
   fixture <- system.file(
     "extdata", "wikidata-cache", "Q42.json",
     package = "wikibaser",
     mustWork = TRUE
   )
-  
+
   expect_true(file.copy(fixture, cache$path))
-  
+
   expect_warning(
     entity <- wb_get_entity(
       "Q42",
@@ -154,7 +154,7 @@ test_that("wb_get_entity warns about stale cached responses", {
     ),
     class = "wikibaser_stale_cache"
   )
-  
+
   expect_identical(entity$id, "Q42")
 })
 
@@ -165,7 +165,7 @@ test_that("authenticated cache refresh requires a session", {
     username = "test-user"
   )
   on.exit(unlink(cache$path, recursive = TRUE), add = TRUE)
-  
+
   expect_error(
     wb_get_entity("Q42", cache = cache),
     "Refreshing an authenticated entity cache requires a session"
@@ -178,12 +178,12 @@ test_that("wb_get_entity preserves managed cache JSON responses", {
     package = "wikibaser",
     mustWork = TRUE
   )
-  
+
   cache <- wb_entity_cache(
     path = path,
     max_age_hours = Inf
   )
-  
+
   json_file <- wb_get_entity(
     "Q42",
     cache = cache,
@@ -191,12 +191,12 @@ test_that("wb_get_entity preserves managed cache JSON responses", {
     as = "json"
   )
   on.exit(unlink(json_file), add = TRUE)
-  
+
   fixture <- file.path(path, "Q42.json")
-  
+
   expect_true(file.exists(json_file))
   expect_false(identical(json_file, fixture))
-  
+
   expect_identical(
     readBin(json_file, "raw", n = file.info(json_file)$size),
     readBin(fixture, "raw", n = file.info(fixture)$size)

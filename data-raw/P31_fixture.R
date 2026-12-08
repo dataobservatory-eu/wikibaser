@@ -3,7 +3,8 @@
 p31_json <- wb_get_entity("P31", as = "json")
 
 response <- jsonlite::fromJSON(
-  p31_json, simplifyVector = FALSE
+  p31_json,
+  simplifyVector = FALSE
 )
 
 languages <- c("en", "hu", "nl", "de")

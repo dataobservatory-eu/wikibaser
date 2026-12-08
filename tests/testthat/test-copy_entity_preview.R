@@ -29,17 +29,18 @@ test_that("copy_entity_preview returns a wide relational projection", {
   entity <- copy_entity_fixture()
   languages <- c("en", "hu", "nl")
   mode <- "label_description_alias"
-  
+
   payload <- copy_entity_terms(
-    entity, languages = languages, mode = mode
+    entity,
+    languages = languages, mode = mode
   )
   payload$datatype <- entity$datatype
-  
+
   result <- copy_entity_preview(
     payload = payload, source_id = "P999", target_id = "P7",
     languages = languages, mode = mode
   )
-  
+
   expected <- tibble::tibble(
     source_id = "P999",
     target_id = "P7",
@@ -53,6 +54,6 @@ test_that("copy_entity_preview returns a wide relational projection", {
     description_nl = NA_character_,
     alias_nl = NA_character_
   )
-  
+
   expect_identical(result, expected)
 })

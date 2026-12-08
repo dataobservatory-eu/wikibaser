@@ -3,7 +3,7 @@ test_that("create_entity_terms converts a single language", {
     c(en = "instance of"),
     argument = "labels"
   )
-  
+
   expect_identical(
     result,
     list(
@@ -17,7 +17,7 @@ test_that("create_entity_terms converts multilingual terms", {
     c(en = "instance of", nl = "instantie van"),
     argument = "labels"
   )
-  
+
   expect_identical(
     result,
     list(
@@ -32,7 +32,7 @@ test_that("create_entity_terms preserves Unicode characters", {
     c(hu = "ekvivalens tulajdonság"),
     argument = "labels"
   )
-  
+
   expect_identical(
     result$hu$value,
     "ekvivalens tulajdonság"
@@ -44,7 +44,7 @@ test_that("create_entity_terms preserves language order", {
     c(nl = "titel", en = "title", hu = "cím"),
     argument = "labels"
   )
-  
+
   expect_identical(names(result), c("nl", "en", "hu"))
 })
 
@@ -59,22 +59,22 @@ test_that("create_entity_terms rejects invalid language names", {
   expect_error(
     create_entity_terms("title", "labels")
   )
-  
+
   expect_error(
     create_entity_terms(setNames("title", ""), "labels")
   )
-  
+
   expect_error(
     create_entity_terms(setNames("title", " "), "labels")
   )
-  
+
   expect_error(
     create_entity_terms(
       setNames("title", NA_character_),
       "labels"
     )
   )
-  
+
   expect_error(
     create_entity_terms(
       c(en = "title", en = "name"),
@@ -87,15 +87,15 @@ test_that("create_entity_terms rejects missing and blank values", {
   expect_error(
     create_entity_terms(c(en = NA_character_), "labels")
   )
-  
+
   expect_error(
     create_entity_terms(c(en = ""), "labels")
   )
-  
+
   expect_error(
     create_entity_terms(c(en = " "), "labels")
   )
-  
+
   expect_error(
     create_entity_terms(
       c(en = "title", nl = NA_character_),
@@ -112,7 +112,7 @@ test_that("create_entity_terms also accepts descriptions", {
     ),
     argument = "descriptions"
   )
-  
+
   expect_identical(
     result$nl,
     list(

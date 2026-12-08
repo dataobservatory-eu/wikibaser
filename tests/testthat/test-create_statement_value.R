@@ -62,7 +62,6 @@ test_that("invalid datatypes are rejected", {
   expect_error(create_statement_value("Example", 1))
 })
 
-
 # Invalid values ----------------------------------------------------------
 
 test_that("invalid statement values are rejected", {

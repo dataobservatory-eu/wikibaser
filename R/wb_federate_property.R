@@ -118,28 +118,7 @@ wb_federate_property <- function(
     )
   }
 
-  # Validate property identifiers.
-  identifiers <- list(
-    source_id = source_id,
-    target_id = target_id,
-    equivalence_source_pid = equivalence_source_pid,
-    equivalence_target_pid = equivalence_target_pid
-  )
-
-  for (argument in names(identifiers)) {
-    id <- identifiers[[argument]]
-
-    if (is.null(id) && argument != "source_id") {
-      next
-    }
-
-    if (!is.character(id) || length(id) != 1L ||
-      is.na(id) || !grepl("^P[1-9][0-9]*$", id)) {
-      abort_argument(argument, "Expected a property identifier.")
-    }
-  }
-
-  # Validate sessions.
+  # Validate sessions -----------------------------------------
   sessions <- list(
     source_session = source_session,
     target_session = target_session
@@ -175,7 +154,7 @@ wb_federate_property <- function(
     }
   }
 
-  # Validate the output filename.
+  # Validate the output filename ------------------------------
   if (!is.null(path) &&
     (!is.character(path) || length(path) != 1L ||
       is.na(path) || !nzchar(trimws(path)))) {
@@ -212,7 +191,7 @@ wb_federate_property <- function(
     }
   }
 
-  # Retrieve the source property.
+  # Retrieve the source property -------------------------------
   source <- wb_get_entity(
     id = source_id,
     session = source_session,
@@ -226,7 +205,7 @@ wb_federate_property <- function(
     cli::cli_abort("Could not retrieve the source property.")
   }
 
-  # Extract descriptive metadata in the selected languages.
+  # Extract descriptive metadata in the selected languages ------
   extract_terms <- function(entity, field) {
     values <- vapply(
       match_languages,
@@ -250,7 +229,7 @@ wb_federate_property <- function(
   labels <- extract_terms(source, "labels")
   descriptions <- extract_terms(source, "descriptions")
 
-  # Retrieve and compare an existing target property.
+  # Retrieve and compare an existing target property -------------
   if (!create_property) {
     destination <- wb_get_entity(
       id = target_id,
@@ -313,7 +292,7 @@ wb_federate_property <- function(
     )
   }
 
-  # Prepare or create a new target property.
+  # Prepare or create a new target property -------------------
   creation <- NULL
 
   if (create_property) {

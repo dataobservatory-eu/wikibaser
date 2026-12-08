@@ -23,7 +23,10 @@ validate_identifier_syntax <- function(
   if (!is.character(id) || length(id) != 1L ||
     is.na(id) || !grepl(pattern, toupper(id))) {
     abort_argument(
-      "id", "Invalid entity identifier syntax for {target} output."
+      "id",
+      paste0(
+        "Invalid entity identifier syntax for ", target, " output."
+      )
     )
   }
 

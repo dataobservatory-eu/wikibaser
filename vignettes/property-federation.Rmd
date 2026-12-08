@@ -1,0 +1,267 @@
+---
+title: "Property federation: why matching entities is not enough"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Property federation: why matching entities is not enough}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+library(wikibaser)
+```
+
+## Why federate properties?
+
+Two knowledge graphs can describe the same people and works without
+using the same relationships. A music discovery service may need to
+identify creators, whereas a musicological database may need to
+separate composers from librettists. Neither database necessarily
+needs to adopt the other's ontology.
+
+Bounded federation makes selected exchanges possible for a declared
+purpose. Identifying corresponding entities is a useful first step,
+but we also need to consider whether the relationship expressed by
+an assertion retains its meaning in the receiving graph.
+
+Property federation establishes reusable, reviewed correspondences
+between selected relationships. It is not a requirement to align
+all properties, nor does every warranted exchange require equivalent
+properties. Some exchanges may require a directional mapping or a
+redefinition instead.
+
+## A musical example
+
+[Madama Butterfly (Q19005)](https://www.wikidata.org/wiki/Q19005)
+is an opera composed by Giacomo Puccini, with a libretto by Luigi
+Illica and Giuseppe Giacosa. Wikidata distinguishes these contributions
+using [composer (P86)](https://www.wikidata.org/wiki/Property:P86)
+and [librettist (P87)](https://www.wikidata.org/wiki/Property:P87).
+Both properties have the Wikibase item datatype.
+
+Suppose a specialist music database wants to answer the question:
+*Who composed the music, and who wrote the libretto?*
+
+Even if the work and all three people have already been reconciled,
+a general creator property cannot answer this question by itself.
+
+```{r contributions}
+contributions <- data.frame(
+  work = "Madama Butterfly",
+  property = c("P86", "P87", "P87"),
+  person = c("Giacomo Puccini", "Luigi Illica", "Giuseppe Giacosa")
+)
+contributions
+```
+
+This is a small illustrative projection of the documented Wikidata
+assertions, not a complete entity export. Qualifiers, references and
+ranks are outside this example.
+
+## Retrieve the source properties
+
+The source is Wikidata. The following optional example retrieves
+current property metadata. It is not evaluated during vignette builds,
+so building the package does not require network access.
+
+```{r live-source, eval=FALSE}
+composer <- wb_get_entity("P86", policy = "api-only")
+librettist <- wb_get_entity("P87", policy = "api-only")
+composer$labels$en$value
+composer$descriptions$en$value
+composer$datatype
+librettist$labels$en$value
+librettist$descriptions$en$value
+librettist$datatype
+```
+
+## Prepare a simulated destination
+
+The destination is a fictional music Wikibase. Its canonical entity
+namespace is `https://music.example/entity/`. We assume that its P1
+is a URL-valued property used to record equivalent-property links.
+This assumption is part of the simulation, not a verified live schema.
+
+For reproducible execution, the following minimal source fixtures
+represent the documented Wikidata properties. They are hand-built
+from the public property pages, not verbatim API snapshots. The
+existing destination creator property is entirely fictional.
+
+```{r fixtures}
+property_fixture <- function(id, label, description) {
+  list(
+    id = id,
+    type = "property",
+    datatype = "wikibase-item",
+    labels = list(
+      en = list(language = "en", value = label)
+    ),
+    descriptions = list(
+      en = list(
+        language = "en", value = description
+      )
+    ),
+    claims = list()
+  )
+}
+
+source_properties <- list(
+  P86 = property_fixture(
+    "P86", "composer", "person who wrote the music"
+  ),
+  P87 = property_fixture(
+    "P87", "librettist", "author of the libretto of a work"
+  )
+)
+
+mock_creator <- property_fixture(
+  "P12", "creator", "agent responsible for creating a work"
+)
+```
+
+The fixture descriptions are paraphrased for this demonstration.
+For actual federation, retrieve and review the current source terms.
+
+## Preview equivalent properties
+
+We assume that the destination intends to preserve the meanings of
+composer and librettist. This is a semantic decision by the reviewer,
+not a conclusion inferred by `wikibaser` from the property labels.
+
+The following function uses testthat's scoped mocking facility to
+replace retrieval only. The actual federation and JSON preparation
+functions are exercised. No API writes are performed.
+
+```{r preview}
+preview_federation <- function(source_id, target_id) {
+  testthat::local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      if (identical(id, "P12")) {
+        return(mock_creator)
+      }
+      if (!id %in% names(source_properties)) {
+        stop("Unexpected fixture identifier: ", id)
+      }
+      source_properties[[id]]
+    },
+    .package = "wikibaser"
+  )
+
+  wb_federate_property(
+    source_id = source_id,
+    target_id = target_id,
+    source_namespace = "http://www.wikidata.org/entity/",
+    target_namespace = "https://music.example/entity/",
+    equivalence_target_pid = if (startsWith(target_id, "S")) {
+      "P1"
+    } else {
+      NULL
+    },
+    property_relationship = "owl:equivalentProperty",
+    match_languages = "en",
+    target = "json"
+  )
+}
+
+composer_preview <- preview_federation("P86", "S10")
+librettist_preview <- preview_federation("P87", "S11")
+composer_preview
+librettist_preview
+```
+
+S10 and S11 are simulated property identifiers, not live Wikibase
+PIDs. The previews preserve the source datatype and descriptive
+metadata and prepare destination-side correspondence statements.
+No reciprocal statement is proposed for Wikidata.
+
+To repeat the creation preview against live Wikidata, without mocking
+or writing to either repository:
+
+```{r live-preview, eval=FALSE}
+wb_federate_property(
+  source_id = "P86",
+  target_id = "S10",
+  target_namespace = "https://music.example/entity/",
+  equivalence_target_pid = "P1",
+  match_languages = "en",
+  target = "json"
+)
+```
+
+## Why not equate composer with creator?
+
+The fictional destination already has P12, a general creator
+property. Its datatype matches Wikidata P86, but its meaning is
+broader. The strict profile rejects this proposed equivalence.
+
+```{r rejected-equivalence}
+tryCatch(
+  preview_federation("P86", "P12"),
+  error = function(e) conditionMessage(e)
+)
+```
+
+This rejection is a metadata safeguard. Matching metadata would not
+by itself prove equivalence either: the reviewer must establish that
+both properties express the same relationship.
+
+The semantic consequence of an incorrect mapping can be demonstrated
+with a simple relational projection. Assume that the destination's
+creator property includes both composers and librettists.
+
+```{r incorrect-inference}
+creators <- unique(contributions$person)
+composers <- contributions$person[contributions$property == "P86"]
+
+# Consequence of incorrectly treating creator and composer as equivalent.
+incorrect_composers <- creators
+setdiff(incorrect_composers, composers)
+```
+
+Illica and Giacosa would be incorrectly attributed as composers of
+this opera. The example concerns their contribution to this work,
+not their occupations or contributions to other works.
+
+In OWL, `owl:equivalentProperty` entails inclusion in both directions.
+If composer and creator were declared equivalent, every creator
+assertion would entail a composer assertion and vice versa. A
+reviewed `rdfs:subPropertyOf` mapping from composer to creator could
+instead support the broader discovery question without implying the
+reverse relationship. Whether that mapping is appropriate depends
+on the local definition of creator.
+
+The R calculation illustrates this consequence; it is not an OWL
+reasoner. The current package supports only the strict equivalence
+profile, not directional property mappings.
+
+## What has been federated?
+
+The two simulated correspondences delimit a small part of the
+semantic competence needed for our question. They do not align the
+complete music ontologies or transfer any assertions about the opera.
+Entity reconciliation, assertion-level review, provenance and
+admission into the destination remain separate operations.
+
+The package records correspondences using URL-valued statements on
+Wikibase property entities. Such statements are not automatically
+executable OWL axioms between RDF predicates. An OWL representation
+would require an explicit mapping to the corresponding direct claim
+predicates (for example via `wikibase:directClaim`).
+
+Strict equivalence is a conservative starting point for investigating
+bounded federation. A broader or directional mapping may be warranted
+for another purpose, without making the two properties equivalent.
+Better federation is not necessarily fuller federation.
+
+## Further reading
+
+- Antal, Daniel (2026). *Bounded Federation: Reviewable Semantic
+  Exchange between Independently Governed Knowledge Graphs*.
+  Working paper, 5 December 2026.
+  <https://doi.org/10.5281/zenodo.24863293>.
+- Wikidata: [Madama Butterfly](https://www.wikidata.org/wiki/Q19005),
+  [composer](https://www.wikidata.org/wiki/Property:P86), and
+  [librettist](https://www.wikidata.org/wiki/Property:P87).
+- W3C. [OWL 2 Web Ontology Language: Direct Semantics](https://www.w3.org/TR/owl2-direct-semantics/).
+- W3C. [RDF Schema 1.1](https://www.w3.org/TR/rdf-schema/).

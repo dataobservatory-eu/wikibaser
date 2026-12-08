@@ -20,6 +20,11 @@ articles:
   contents:
   - entity-retrieval
 
+- title: Bounded federation
+  navbar: Bounded federation
+  contents:
+  - property-federation
+
 authors:
   Daniel Antal:
     href: https://reprex.nl/authors/daniel_antal/
@@ -71,6 +76,7 @@ reference:
     contents:
       - wb_copy_entity
       - wb_federate_property
+      - wb_translate_entity
 
   - title: "Statement analysis and data quality"
     desc: >

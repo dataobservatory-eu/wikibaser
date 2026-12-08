@@ -14,6 +14,7 @@ WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.o
 [![R-CMD-check](https://github.com/dataobservatory-eu/wikibaser/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/dataobservatory-eu/wikibaser/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/dataobservatory-eu/wikibaser/graph/badge.svg)](https://app.codecov.io/gh/dataobservatory-eu/wikibaser)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24983798.svg)](https://doi.org/10.5281/zenodo.24983798)
 <!-- badges: end -->
 
 **wikibaser** provides a lightweight R interface to the [MediaWiki

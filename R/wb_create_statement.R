@@ -130,7 +130,7 @@ wb_create_statement <- function(
     return(copy_entity_json(payload = payload, path = path))
   }
 
-  # Create the statement.
+  # Create the statement -------------------------------------
   response <- session$request |>
     httr2::req_method("POST") |>
     httr2::req_body_form(
@@ -145,34 +145,18 @@ wb_create_statement <- function(
     httr2::req_perform() |>
     httr2::resp_body_json()
 
-  # Report API errors.
+  # Report API errors -----------------------------------------
   if (!is.null(response$error)) {
-    error <- response$error
-
-    details <- vapply(
-      error$messages,
-      function(x) {
-        paste(
-          x$name,
-          paste(unlist(x$parameters), collapse = ", "),
-          sep = ": "
-        )
-      },
-      character(1)
-    )
-
     cli::cli_abort(
       c(
         "Wikibase statement creation failed.",
-        "x" = "API error code: {error$code}",
-        "i" = "{error$info}",
+        resolve_api_error(response$error),
         "i" = "Entity: {entity_id}",
         "i" = "Property: {property_id}",
-        "i" = "Repository: {session$url}",
-        stats::setNames(details, rep("i", length(details)))
+        "i" = "Repository: {session$url}"
       ),
       class = "wikibaser_api_error",
-      api_error = error
+      api_error = response$error
     )
   }
 

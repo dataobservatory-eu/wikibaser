@@ -105,13 +105,15 @@ wb_create_entity <- function(
   )
 
   if (!is.null(descriptions)) {
+    # If descriptions exist, add them as entity terms
     payload$descriptions <- create_entity_terms(
       descriptions, "descriptions"
     )
   }
 
   if (!is.null(aliases)) {
-    payload$aliases <- create_entity_aliases(aliases)
+    # If aliases exist, add them as entity terms
+    payload$aliases <- create_entity_terms(aliases, "aliases")
   }
 
   if (type == "property") {

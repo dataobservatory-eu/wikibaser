@@ -5,7 +5,8 @@
 #'
 #' @param source_id Source property identifier.
 #' @param target_id Target property identifier. If `NULL`, a new
-#'   property is prepared or created.
+#'   property is prepared or created. For JSON output, a simulated
+#'   property identifier (SID) may be supplied.
 #' @param source_session,target_session Optional authenticated
 #'   Wikibase sessions returned by [wb_login()].
 #' @param source_url,target_url Optional Wikibase API endpoints.
@@ -30,8 +31,9 @@
 #' using the source datatype and descriptive metadata in the
 #' selected languages.
 #'
-#' JSON previews of new properties use the reserved identifier
-#' `P0`. This identifier must never be submitted to a live API.
+#' JSON previews of new properties use simulated property
+#' identifiers (SIDs), defaulting to `S1`. Simulated identifiers
+#' must never be submitted to a live Wikibase API.
 #'
 #' Semantic equivalence must be warranted by the caller.
 #' Reciprocal writes are independent and not transactional.
@@ -58,7 +60,46 @@ wb_federate_property <- function(
   path = NULL
 ) {
   target <- match.arg(target)
-  create_property <- is.null(target_id)
+
+  # Validate and normalise property identifiers.
+  source_id <- validate_identifier_syntax(source_id, "wikibase")
+
+  if (!is.null(target_id)) {
+    target_id <- validate_identifier_syntax(target_id, target)
+  }
+
+  if (!is.null(equivalence_source_pid)) {
+    equivalence_source_pid <- validate_identifier_syntax(
+      equivalence_source_pid, "wikibase"
+    )
+  }
+
+  if (!is.null(equivalence_target_pid)) {
+    equivalence_target_pid <- validate_identifier_syntax(
+      equivalence_target_pid, "wikibase"
+    )
+  }
+
+  identifiers <- list(
+    source_id = source_id,
+    equivalence_source_pid = equivalence_source_pid,
+    equivalence_target_pid = equivalence_target_pid
+  )
+
+  for (argument in names(identifiers)) {
+    id <- identifiers[[argument]]
+
+    if (!is.null(id) && !startsWith(id, "P")) {
+      abort_argument(argument, "Expected a property identifier.")
+    }
+  }
+
+  if (!is.null(target_id) && !grepl("^[PS]", target_id)) {
+    abort_argument("target_id", "Expected a PID or SID.")
+  }
+
+  create_property <- is.null(target_id) ||
+    startsWith(target_id, "S")
 
   # Validate the semantic profile.
   if (!identical(property_relationship, "owl:equivalentProperty")) {
@@ -291,7 +332,9 @@ wb_federate_property <- function(
         simplifyVector = FALSE
       )
 
-      target_id <- "P0"
+      if (is.null(target_id)) {
+        target_id <- "S1"
+      } # simulated
 
       destination <- list(
         id = target_id,
@@ -331,11 +374,12 @@ wb_federate_property <- function(
       return(list(status = "existing", statement = existing))
     }
 
-    if (target == "json" && identical(entity$id, "P0")) {
+    if (target == "json" && startsWith(entity$id, "S")) {
+      # simulated result
       return(list(
         status = "simulated",
         statement = list(
-          entity = "P0",
+          entity = entity$id,
           property = pid,
           snaktype = "value",
           value = as.character(create_statement_value(uri, "url"))
@@ -374,7 +418,7 @@ wb_federate_property <- function(
     target_uri = target_uri,
     datatype = source$datatype,
     match_languages = match_languages,
-    simulated = identical(target_id, "P0"),
+    simulated = startsWith(target_id, "S"),
     creation = creation
   )
 

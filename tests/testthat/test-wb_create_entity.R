@@ -8,7 +8,7 @@ test_that("wb_create_entity rejects invalid live sessions", {
       target = "wikibase"
     )
   )
-  
+
   expect_error(
     wb_create_entity(
       session = list(),
@@ -22,7 +22,7 @@ test_that("wb_create_entity permits JSON output without a session", {
   result <- wb_create_entity(
     labels = c(en = "title")
   )
-  
+
   expect_s3_class(result, "json")
   expect_true(jsonlite::validate(result))
 })

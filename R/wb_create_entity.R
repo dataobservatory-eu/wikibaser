@@ -137,13 +137,39 @@ wb_create_entity <- function(
     httr2::resp_body_json()
 
   if (!is.null(response$error)) {
+    error <- response$error
+
+    code <- if (is.null(error$code)) {
+      "unknown"
+    } else {
+      error$code
+    }
+
+    message <- if (is.null(error$info)) {
+      "No explanatory message returned by the API."
+    } else {
+      error$info
+    }
+
     cli::cli_abort(
-      "Wikibase API error: {response$error$info}"
+      c(
+        "Wikibase entity creation failed.",
+        "x" = "API error code: {code}",
+        "i" = "{message}",
+        "i" = "Entity type: {type}",
+        "i" = "Repository: {session$url}"
+      ),
+      class = "wikibaser_api_error",
+      api_error = error
     )
   }
 
   if (is.null(response$entity$id)) {
-    cli::cli_abort("The API did not return a created entity.")
+    cli::cli_abort(
+      "The API did not return a created entity.",
+      class = "wikibaser_api_error",
+      api_response = response
+    )
   }
 
   response$entity

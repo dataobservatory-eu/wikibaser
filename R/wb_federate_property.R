@@ -242,7 +242,7 @@ wb_federate_property <- function(
     )) {
       cli::cli_abort("Property labels must be identical.")
     }
-    
+
     if (!identical(
       descriptions,
       extract_entity_terms(
@@ -251,6 +251,7 @@ wb_federate_property <- function(
     )) {
       cli::cli_abort("Property descriptions must be identical.")
     }
+  }
 
   # Validate the equivalence properties before any writes.
   validate_equivalence <- function(pid, session, url) {
@@ -290,11 +291,11 @@ wb_federate_property <- function(
 
   if (create_property) {
     creation_descriptions <- descriptions[!is.na(descriptions)]
-    
+
     if (!length(creation_descriptions)) {
       creation_descriptions <- NULL
     }
-    
+
     creation <- wb_create_entity(
       session = target_session,
       type = "property",

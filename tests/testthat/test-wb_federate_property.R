@@ -378,3 +378,152 @@ test_that("federation previews can be written to JSON files", {
     result
   )
 })
+
+
+# Optional descriptions --------------------------------------------------
+
+test_that("new properties can be created without descriptions", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+      entity$descriptions <- NULL
+      entity
+    }
+  )
+
+  result <- federation_preview()
+
+  expect_identical(result$creation$labels$en$value, "instance of")
+  expect_null(result$creation$descriptions)
+  expect_identical(result$creation$datatype, "wikibase-item")
+})
+
+
+test_that("new properties preserve only available descriptions", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+
+      entity$labels$nl <- list(
+        language = "nl",
+        value = "instantie van"
+      )
+
+      entity
+    }
+  )
+
+  result <- federation_preview(
+    match_languages = c("en", "nl")
+  )
+
+  expect_named(result$creation$labels, c("en", "nl"))
+  expect_named(result$creation$descriptions, "en")
+  expect_identical(
+    result$creation$descriptions$en$value,
+    "Class of which the subject is an instance."
+  )
+  expect_null(result$creation$descriptions$nl)
+})
+
+
+test_that("existing properties may both lack descriptions", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+      entity$descriptions <- NULL
+      entity
+    }
+  )
+
+  result <- federation_preview(
+    target_id = "P2",
+    equivalence_target_pid = "P8"
+  )
+
+  expect_identical(result$target_id, "P2")
+  expect_false(result$simulated)
+  expect_identical(result$target_statement$status, "proposed")
+})
+
+
+test_that("a missing source description prevents strict matching", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+
+      if (identical(id, "P31")) {
+        entity$descriptions <- NULL
+      }
+
+      entity
+    }
+  )
+
+  expect_error(
+    federation_preview(target_id = "P2"),
+    "Property descriptions must be identical",
+    class = "rlang_error"
+  )
+})
+
+
+test_that("a missing target description prevents strict matching", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+
+      if (identical(id, "P2")) {
+        entity$descriptions <- NULL
+      }
+
+      entity
+    }
+  )
+
+  expect_error(
+    federation_preview(target_id = "P2"),
+    "Property descriptions must be identical",
+    class = "rlang_error"
+  )
+})
+
+
+# Mandatory labels --------------------------------------------------------
+
+test_that("missing source labels prevent property creation", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+      entity$labels <- NULL
+      entity
+    }
+  )
+
+  expect_error(
+    federation_preview(),
+    "Missing labels in language en",
+    class = "rlang_error"
+  )
+})
+
+
+test_that("missing target labels prevent property federation", {
+  local_mocked_bindings(
+    wb_get_entity = function(id, ...) {
+      entity <- federation_mock_get_entity(id)
+
+      if (identical(id, "P2")) {
+        entity$labels <- NULL
+      }
+
+      entity
+    }
+  )
+
+  expect_error(
+    federation_preview(target_id = "P2"),
+    "Missing labels in language en",
+    class = "rlang_error"
+  )
+})

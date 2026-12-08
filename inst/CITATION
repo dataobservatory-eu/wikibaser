@@ -10,13 +10,15 @@ bibentry(
     family = "Antal"
   ),
   year = "2026",
+  month = "12", 
+  day  = "08",
   organisation = "Reprex B.V.",
-  note = "R package version 0.0.2",
+  note = "R package version 0.0.3",
   doi = "10.5281/zenodo.24513101",
   textVersion = paste(
     "Antal, D. (2026).",
     "wikibaser: Tools for MediaWiki, Wikibase and Wikidata Federation.",
-    "R package version 0.0.2. Reprex B.V.",
-    "https://doi.org/10.5281/zenodo.24513101"
+    "R package version 0.0.3. Reprex B.V.",
+    "https://doi.org/10.5281/zenodo.24983798"
   )
 )

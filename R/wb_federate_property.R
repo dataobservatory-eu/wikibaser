@@ -206,28 +206,14 @@ wb_federate_property <- function(
   }
 
   # Extract descriptive metadata in the selected languages ------
-  extract_terms <- function(entity, field) {
-    values <- vapply(
-      match_languages,
-      function(language) {
-        value <- entity[[field]][[language]]$value
+  labels <- extract_entity_terms(
+    source, "labels", match_languages,
+    required = TRUE
+  )
 
-        if (is.null(value)) {
-          cli::cli_abort(
-            "Missing {field} in language {language}."
-          )
-        }
-
-        value
-      },
-      character(1)
-    )
-
-    stats::setNames(values, match_languages)
-  }
-
-  labels <- extract_terms(source, "labels")
-  descriptions <- extract_terms(source, "descriptions")
+  descriptions <- extract_entity_terms(
+    source, "descriptions", match_languages
+  )
 
   # Retrieve and compare an existing target property -------------
   if (!create_property) {

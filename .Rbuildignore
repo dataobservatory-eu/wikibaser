@@ -13,3 +13,5 @@
 ^doc$
 ^Meta$
 ^prompt\.md$
+^CODING-GUIDELINES\.md$
+^codemeta\.json$

@@ -94,7 +94,8 @@ destination modifies the target repository.
 }
 \examples{
 source_path <- system.file(
-  "extdata", "wikidata-cache", package = "wikibaser"
+  "extdata", "wikidata-cache",
+  package = "wikibaser"
 )
 
 wb_copy_entity(

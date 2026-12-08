@@ -3,6 +3,7 @@
 export(count_statements)
 export(statement_density)
 export(wb_copy_entity)
+export(wb_create_entity)
 export(wb_entity_assertions)
 export(wb_entity_cache)
 export(wb_entity_description)
@@ -15,6 +16,7 @@ importFrom(cli,
 )
 importFrom(curl,form_file)
 importFrom(httr2,
+  req_body_form,
   req_body_multipart,
   req_method,
   req_perform,

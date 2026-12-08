@@ -6,21 +6,29 @@
   items and properties with multilingual metadata.
 * Added `wb_create_statement()` for preparing and creating
   string, external identifier, URL and Commons media statements.
-* Added JSON previews and structured API error reporting.
+* Added JSON previews for entity and statement creation.
+
+### Entity translation
+
+* Added `wb_translate_entity()` for updating labels, descriptions
+  and aliases independently of semantic statements.
+* Added JSON previews for linguistic metadata updates.
+* Added validation of translation arguments, alias deduplication
+  and preservation of multilingual Unicode text.
 
 ### Bounded federation
 
 * Added `wb_federate_property()` for reviewed property
   correspondences between independently governed Wikibase
   repositories, using `owl:equivalentProperty`.
-* Added validation of datatype, labels and descriptions in
-  selected languages, with detection of existing equivalence
-  statements.
+* Added strict validation of datatypes and mandatory labels
+  in selected languages.
+* Made descriptions optional, while requiring matching
+  descriptions or their mutual absence for existing properties.
+* Added detection of existing equivalence statements to avoid
+  duplicate statement creation.
 * Introduced simulated item (RID) and property (SID) identifier
   syntax for JSON previews, distinct from live Wikibase identifiers.
-* Added deterministic offline tests for property federation,
-  simulated creation, semantic compatibility, reciprocal
-  statement preparation and batch composition.
 
 ### Local entity retrieval
 

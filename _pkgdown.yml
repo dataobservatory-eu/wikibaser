@@ -55,6 +55,23 @@ reference:
       - wb_entity_description
       - wb_entity_assertions
 
+  - title: "Entity and statement creation"
+    desc: >
+      Prepare JSON payloads and create Wikibase entities
+      and statements in authenticated repositories.
+    contents:
+      - wb_create_entity
+      - wb_create_statement
+
+  - title: "Bounded federation"
+    desc: >
+      Establish reviewed semantic correspondences between
+      independently governed Wikibase repositories, with
+      simulated identifiers and reviewable JSON previews.
+    contents:
+      - wb_copy_entity
+      - wb_federate_property
+
   - title: "Statement analysis and data quality"
     desc: >
       Count represented assertion values and analyse property

@@ -21,9 +21,9 @@ Action API](https://www.mediawiki.org/wiki/API:Main_page) for working
 with [Wikibase](https://www.mediawiki.org/wiki/Wikibase) repositories
 and [Wikidata](https://www.wikidata.org/).
 
-The package supports reproducible retrieval, transformation and
-validation of structured, multilingual knowledge from public and
-authenticated repositories.
+The package supports reproducible retrieval, transformation, validation,
+creation and federation of structured, multilingual knowledge from
+public and authenticated repositories.
 
 ## Features
 
@@ -31,7 +31,8 @@ authenticated repositories.
 - Cache original JSON responses for reproducible and offline retrieval.
 - Extract multilingual labels, descriptions and aliases into tables.
 - Extract statement values and analyse their distribution.
-- Authenticate with Wikibase and upload files to MediaWiki.
+- Authenticate, upload media, and create entities and statements.
+- Prepare and review bounded property federation across repositories.
 
 ## Installation
 
@@ -81,8 +82,8 @@ further examples.
 ## Development status
 
 **wikibaser** is experimental and under active development. Future
-development will focus on entity editing and federation between Wikibase
-repositories and Wikidata.
+development will extend bounded federation from properties to items and
+statements across independently governed knowledge graphs.
 
 Contributions, bug reports and feature requests are welcome via the
 [GitHub issue

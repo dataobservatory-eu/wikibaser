@@ -3,8 +3,8 @@
 #' Retrieves an item or property from a Wikibase repository,
 #' a managed entity cache or a directory of local JSON files.
 #'
-#' @param id A Wikibase item or property identifier, such as
-#'   `"Q42"` or `"P31"`.
+#' @param id A Wikibase item, property or lexeme identifier, such as
+#'   `"Q42"`, `"P31"` or `"L1"`.
 #' @param session An optional authenticated Wikibase session
 #'   returned by [wb_login()].
 #' @param url An optional Wikibase API endpoint. If omitted,
@@ -114,6 +114,7 @@
 #' \donttest{
 #' wb_get_entity("Q42")
 #' wb_get_entity("P31")
+#' wb_get_entity("L1")
 #' }
 wb_get_entity <- function(
   id,
@@ -127,10 +128,10 @@ wb_get_entity <- function(
   as <- match.arg(as)
 
   if (!is.character(id) || length(id) != 1L ||
-    is.na(id) || !grepl("^[QP][1-9][0-9]*$", id)) {
+    is.na(id) || !grepl("^[QPL][1-9][0-9]*$", id)) {
     abort_argument(
       "id",
-      "{.arg id} must be an item or property identifier."
+      "{.arg id} must be an item, property or lexeme identifier."
     )
   }
 

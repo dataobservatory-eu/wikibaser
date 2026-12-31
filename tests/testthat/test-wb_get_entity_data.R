@@ -283,3 +283,101 @@ test_that("wb_get_entity_data preserves existing files on failure", {
     original
   )
 })
+
+# File replacement --------------------------------------------------------
+
+test_that("wb_get_entity_data replaces existing files on success", {
+  body <- charToRaw("# Updated N-Triples response\n")
+
+  response <- httr2::response(
+    status_code = 200L,
+    headers = list("Content-Type" = "application/n-triples"),
+    body = body
+  )
+
+  httr2::local_mocked_responses(list(response))
+
+  path <- tempfile()
+  dir.create(path)
+  on.exit(unlink(path, recursive = TRUE), add = TRUE)
+
+  file <- file.path(path, "Q42.nt")
+  writeBin(charToRaw("# Previous response\n"), file)
+
+  result <- wb_get_entity_data("Q42", format = "nt", path = path)
+
+  expect_identical(result, file)
+  expect_identical(
+    readBin(file, "raw", n = file.info(file)$size),
+    body
+  )
+})
+
+
+# Authenticated retrieval --------------------------------------------------
+
+test_that("wb_get_entity_data supports authenticated sessions", {
+  url <- "https://example.org/w/api.php"
+
+  session <- structure(
+    list(
+      request = httr2::request(url),
+      csrf_token = "test-token",
+      username = "TestUser",
+      url = url,
+      cookie_file = tempfile()
+    ),
+    class = c("wikibase_session", "list")
+  )
+
+  body <- charToRaw("# Authenticated N-Triples response\n")
+
+  response <- httr2::response(
+    status_code = 200L,
+    headers = list("Content-Type" = "application/n-triples"),
+    body = body
+  )
+
+  httr2::local_mocked_responses(list(response))
+
+  path <- tempfile()
+  dir.create(path)
+  on.exit(unlink(path, recursive = TRUE), add = TRUE)
+
+  file <- wb_get_entity_data(
+    "Q42",
+    session = session, format = "nt", path = path
+  )
+
+  expect_identical(file, file.path(path, "Q42.nt"))
+  expect_true(file.exists(file))
+  expect_identical(
+    readBin(file, "raw", n = file.info(file)$size),
+    body
+  )
+})
+
+# Repository consistency ---------------------------------------------------
+
+test_that("wb_get_entity_data rejects conflicting repository URLs", {
+  url <- "https://example.org/w/api.php"
+
+  session <- structure(
+    list(
+      request = httr2::request(url),
+      csrf_token = "test-token",
+      username = "TestUser",
+      url = url,
+      cookie_file = tempfile()
+    ),
+    class = c("wikibase_session", "list")
+  )
+
+  expect_error(
+    wb_get_entity_data(
+      "Q42",
+      session = session,
+      url = "https://other.example.org/w/api.php"
+    )
+  )
+})

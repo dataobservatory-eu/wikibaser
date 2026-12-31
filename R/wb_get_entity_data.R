@@ -100,7 +100,7 @@ wb_get_entity_data <- function(
   if (length(content_type) != 1L ||
     !content_type %in% expected_types) {
     abort_http(
-      "Unexpected response media type for {.val {format}}."
+      paste0("Unexpected response media type for ", format, ".")
     )
   }
 

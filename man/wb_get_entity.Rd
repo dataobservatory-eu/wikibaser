@@ -15,8 +15,8 @@ wb_get_entity(
 )
 }
 \arguments{
-\item{id}{A Wikibase item or property identifier, such as
-\code{"Q42"} or \code{"P31"}.}
+\item{id}{A Wikibase item, property or lexeme identifier, such as
+\code{"Q42"}, \code{"P31"} or \code{"L1"}.}
 
 \item{session}{An optional authenticated Wikibase session
 returned by \code{\link[=wb_login]{wb_login()}}.}
@@ -132,6 +132,7 @@ wb_get_entity(
 \donttest{
 wb_get_entity("Q42")
 wb_get_entity("P31")
+wb_get_entity("L1")
 }
 }
 \seealso{

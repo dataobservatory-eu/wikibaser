@@ -1,0 +1,491 @@
+---
+title: "Datatype-sensitive bounded federation with Wikibaser"
+author: "Daniel Antal"
+date: "2026-12-31"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Datatype-sensitive bounded federation with Wikibaser}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+*Working specification, version 0.1. Not yet an implemented interface.*
+This vignette is deliberately maintained alongside an exploratory R script
+(RT13). Results of the experiment may change the specification before the
+function is implemented. No network access is needed to render this document.
+
+## Purpose
+
+Wikibaser retrieves and interprets the representation conventions of Wikibase.
+A native entity export can contain substantially more information than is
+useful for a particular exchange. Selecting a smaller graph is not merely
+compression: it defines which propositions and interpretative contexts enter
+the exchange. Even a reduction within one Wikibase is an initial exercise in
+bounded federation.
+
+We distinguish three operations:
+
+| Operation | Responsibility |
+|---|---|
+| Entity-oriented RDF reduction | Select explicit source graph parts according to a documented purpose and retain their necessary representational support. |
+| Statement-preserving relational projection | Expose entities, statements, qualifiers, references and multilingual metadata for computational and human review. |
+| Representation reconstruction | Reconstruct the selected RDF graph without losing assertion identity or contextual information. |
+
+The first operation belongs to Wikibaser. The other two provide an interface to
+Betwixt and generic RDF tooling; they do not require Wikibaser to implement
+the Betwixt review algebra. A reviewable relational projection is not a
+canonical knowledge model, and a selected source graph is not an admitted
+destination graph.
+
+The open-source package (GPL >= 3) should provide the infrastructure for
+explicit selection and explain the consequences of that selection. More
+advanced referential, predicate and structural mediation, bidirectional
+correspondences, lexicographical mediation, and destination-governed admission
+are separate concerns. They may be supported by Reprex Relay or other
+applications. This is a functional boundary, not a claim that the open-source
+licence itself prevents those operations.
+
+## A low level of ontological commitment
+
+RDF is a graph data model, not a commitment to a specific domain ontology.
+A parser can accept structurally valid statements without knowing whether
+they express sensible knowledge. A generic RDF store, Betwixt and an
+N-Triples parser have different computational responsibilities, but none
+needs to decide whether a source's mereological model is correct.
+
+Wikibaser must understand the source's *representation* before selecting it:
+the difference between a statement link, a main snak, a qualifier, a
+reference, and a structured value; the relationship of lexemes to forms
+and senses; and the property declarations that explain these constructions.
+
+We call the retention of this necessary support *representation closure*.
+It is relative to the selected statements and the source representation,
+not an RDF/OWL deductive closure and not a recursive import of the world
+described by the source.
+
+Where applicable, explicitly asserted mappings to RDF, RDFS, OWL and OntoLex
+are retained unchanged. A retrieved property must retain its own declaration,
+datatype and native predicate roles, even when it has no selected claims.
+Declarations needed to interpret selected predicates are retained when
+available. No unasserted equivalence is constructed. Unavailable or conflicting
+declarations that prevent interpretation are diagnosed.
+
+For example, Wikidata P31 (instance of) and P279 (subclass of) may be central
+to one competency question. P361 (part of) may be central to another. None is
+automatically a mandatory domain predicate. A musical band member, a member
+of a collection and a physical component need not participate in the same
+mereological relation. Reinterpreting such relations would be predicate or
+structural mediation, beyond this vignette.
+
+## Datatype-sensitive federation
+
+Syntax is already one layer of semantics. A representation must preserve
+not only the displayed value but its RDF term category, lexical form,
+datatype IRI, language tag and relevant structural context. An IRI, a blank
+node, a plain numeric-looking string and a typed decimal are not interchangeable.
+
+For the purposes of representation reconstruction, preserve even distinct
+lexical forms of the same datatype value. For example, the literals
+`"02500"^^xsd:integer` and `"2500"^^xsd:integer` may denote the same integer
+but need not be the same RDF term. The original source representation is
+also documentary evidence and should remain independently available.
+
+R's native character and numeric representations do not by themselves
+implement RDF's literal model. A particular concern from the N-Triples
+experiments is the handling of escaped NUL: a syntactically encoded RDF
+literal need not be representable as a decoded R character string. Test
+escaped lexical preservation separately from decoding; do not silently
+truncate, substitute or conflate values. The exact failing fixture and
+parser behaviour must be established experimentally.
+
+The same applies to Betwixt: a typed relational projection must preserve
+the semantic distinctions needed for faithful reconstruction. The long
+and wide form of a review surface cannot resolve this by presentation
+alone.
+
+## Proposed interface
+
+As of this draft, Wikibaser 0.0.31 exposes `wb_get_entity()` for native JSON
+retrieval and `wb_get_entity_data()` for untransformed Special:EntityData
+serialisations. The repository also contains `wb_get_entity_rdf()`, a
+line-oriented N-Triples retrieval helper, not a semantic graph selector.
+The following is a new, proposed interface; it is not runnable package code.
+
+```r
+wb_get_entity_graph(
+  id, session = NULL, url = NULL, path = tempdir(),
+  properties = NULL, ranks = c("normal", "preferred"),
+  qualifiers = TRUE, references = TRUE, sitelinks = TRUE,
+  direct = FALSE, normalised = FALSE,
+  language_codes = NULL, language_ids = NULL,
+  language_code_property = NULL,
+  unit_codes = NULL, unit_ids = NULL, unit_code_property = NULL,
+  translation_properties = NULL,
+  unresolved = c("exclude", "retain", "error")
+)
+```
+
+All names and defaults remain subject to RT13. In particular, how the
+function accepts archived inputs, how policy is represented for reuse, and
+whether explicit supplementary retrieval needs its own argument must be
+settled before implementation. Existing retrieval functions remain unchanged.
+The source endpoint and repository-specific IRI namespace are distinct;
+a QID or PID is local to that source.
+
+| Argument | Proposed meaning |
+|---|---|
+| `id, session, url, path` | Native source entity and retrieval context; path is for output, not an instruction to rewrite the archive. |
+| `properties = NULL` | No restriction on main statement predicates; an explicit PID vector selects them. It does not filter qualifier predicates. |
+| `ranks` | Normal and preferred source statements are eligible; deprecated statements are excluded by default. An explicit alternative, if supported, is logged. |
+| `qualifiers, references` | Retain complete qualifying and evidentiary context. Explicit omission is an advanced, diagnosed reduction. |
+| `sitelinks` | Retain source sitelinks within the declared language scope where the language is ascertainable. |
+| `direct` | Omit source truthy/direct assertions by default. Optional retention must be source-faithful and consistent with selected statements. |
+| `normalised` | Omit computational/normalised values by default; retain native value structures. Explicit inclusion is a separate choice. |
+| `language_codes, language_ids, language_code_property` | Optional language ranges, source language concepts and asserted code mapping. |
+| `unit_codes, unit_ids, unit_code_property` | Optional measure code strings, source unit concepts and asserted code mapping. |
+| `translation_properties` | Explicit source PIDs identifying translation relationships for language-dependent selection. |
+| `unresolved` | Default conservative exclusion with warning; optional retention with warning or stop with diagnostics. |
+
+NULL means no declared restriction in that dimension, not an inferred
+match to a destination. Whether an empty vector selects nothing or is invalid
+should be made explicit in the final API. Validate incompatible arguments
+before selection. Unresolved data is distinct from invalid arguments.
+
+## Statement identity, rank and direct assertions
+
+A Wikibase statement identifier distinguishes occurrences even if their
+subject, predicate and simple value coincide. Qualifiers, references and
+rank can differ. This is why the identifier is retained as a source identity
+rather than replaced by the entity-property pair. It does not automatically
+become a destination statement identifier.
+
+The default retains normal and preferred statements and their asserted
+rank. It omits deprecated statements and the derived marker
+`wikibase:BestRank`. The rank is source metadata, not a preference imposed
+on another graph. RDF graphs have no intrinsic ordering. If a relational
+review interface offers alphabetical label ordering or rank grouping,
+that is a presentation convention only.
+
+Consider an illustrative population property with two normal statements
+(1,000 and 1,200, with different dates), a preferred statement (1,500)
+and a deprecated statement (900). Wikibase's truthy view selects 1,500.
+Without preferred statements, the normal statements supply the truthy view.
+Selective exchange may retain a different set, so a native direct assertion
+cannot be taken as an independent context-free claim or silently recomputed
+after reduction. If direct retention is requested, retain only existing
+direct triples supported by eligible source statement occurrences under
+the original truthy rule. The exact treatment of no-value and some-value
+truthy representations needs testing. No new direct assertion is inferred.
+
+The reduced statement graph must retain the distinction between an asserted
+value, an unknown value and no value. Unknown value is not a missing database
+cell; no value is not the empty string. In Wikibase RDF these distinctions
+have representation-specific constructions. Missing required support is a
+diagnostic, not a licence to invent it.
+
+## Language selection
+
+Language tags and language entities are two different mechanisms. Both
+are needed, especially when item-oriented and lexicographical graphs are
+exchanged together.
+
+| Selection | Interpretation |
+|---|---|
+| No language arguments | No language restriction. |
+| Codes only (e.g. `c("en", "hu")`) | Select tagged representations using RFC 4647 basic filtering; not an assertion of language-concept identity. |
+| IDs only | Select explicitly identified language concepts in language roles; do not guess corresponding tags. |
+| IDs and code property | Resolve codes using statements on those language concepts and apply corresponding tag selection. |
+| Codes, IDs and code property | Check that supplied selections agree with the asserted mapping; diagnose missing or conflicting evidence. |
+
+A code property alone is not sufficient. Neither a language label nor a
+QID from a different repository is a reliable mapping. Code values and
+language tags may have different conventions; a mapping must be declared,
+not guessed. Multiple codes can be legitimate, and language ranges can
+match several tags. Case-insensitive basic filtering, such as `en` selecting
+`en-GB`, is an operational rule, not a linguistic equivalence assertion.
+
+Apply the selection to labels, aliases, descriptions, external entity
+labels, sense glosses and sitelinks where language can be established.
+Do not filter an ordinary untagged string or every statement mentioning
+a language entity as though that statement were a language tag. Sitelinks
+require a reliable source site-language mapping; a project name or a
+domain suffix is not always enough.
+
+Monolingual text assertion values participate in language selection too.
+A novel by Jules Verne may have hundreds of translated titles. If Hungarian
+and English are requested, an unrelated French or Dutch title is outside
+scope. The retained titles keep their actual RDF tags. The selection says
+nothing about which title is authoritative or the original title.
+
+### Lexemes
+
+Lexicographical structures cannot be treated as incidental multilingual
+labels. Preserve the lexeme's identity, lexical category and language
+entity, basic lemma representations, forms and senses and their
+relationships, form representations and grammatical features. Preserve
+their identifiers and structural links even when several script variants
+are needed to interpret them. Apply the language scope to sense glosses
+and to explicitly selected translation relationships, rather than deleting
+the lexical core.
+
+The schematic below uses Wikidata examples, not mandatory property numbers
+for other Wikibase instances.
+
+```text
+                      language item (e.g. Q1860 English)
+                              ^
+                              | dct:language
+  lexical category <---------- Lexeme L
+            wikibase:lexicalCategory | \
+                        ontolex:lexicalForm |  \ ontolex:sense
+                                     v   v
+                                 Form   Sense -- P5137 --> concept item
+                                          |
+                         explicit translation property
+                                          |
+                                          v
+                                  target Sense/Lexeme*
+```
+
+*The exact source predicate and its target type must be established from
+the source model; translation may connect senses rather than root lexemes.*
+P5137 illustrates a Wikidata sense-to-item statement, not an asserted OWL
+equivalence. In native RDF the property statement has its own statement
+node. The lexical graph also uses the OntoLex vocabulary for its
+representation. Preserve the applicable asserted vocabulary and schema
+mappings without introducing a global lexicographical ontology.
+
+If translation PIDs are supplied and a language scope is active, determine
+the target lexeme's language from available source evidence. Retain the
+translation statement only if that language is selected. Unavailable target
+language is unresolved; there is no automatic traversal of translation
+networks. Translation PIDs default to NULL, meaning no special translation
+interpretation has been requested. Ordinary relation selection still applies.
+If a user explicitly retrieves a lexeme root in another language, preserve
+its lexical identity and diagnose the scope conflict rather than silently
+returning an unintelligible fragment. The precise root policy is open.
+
+## Quantities and computational context
+
+The unit of a quantity is part of its meaning: 2,500 without a unit is
+not the same information as 2,500 grams. A Wikibase quantity may have both
+a simple RDF value and a structured value node carrying the native amount,
+unit and uncertainty bounds. Retain the native structures and original
+unit IRIs. Remove normalised/computational value links and conversion
+structures by default, not the unit-bearing native representation.
+
+Imagine graph A uses grams and kilograms and graph B uses grams, ounces
+and pounds. If the graphs share a genuinely established gram concept,
+gram-based statements offer a limited exchange opportunity. Importing
+other concepts or determining whether kilograms can be translated to pounds
+is a separate federation decision. The selection never performs conversion
+or equates units on the basis of labels.
+
+The unit parameters parallel the language selection. IDs identify source
+concepts; codes require an explicit code scheme/property and observed
+mappings when used for conceptual selection. If both are supplied, verify
+their correspondence. No code property is assumed to exist in all Wikibases.
+Codes are scheme-specific and are not universally case-insensitive.
+Retain quantities whose unit is in scope. An observed native unitless
+sentinel is not a missing unit and remains eligible by default; its native
+encoding must survive. Missing or ambiguous measurement context is unresolved.
+No unit concept is recursively expanded merely because it was retained.
+
+Wikibase unitless quantities can overlap in apparent meaning with integers
+and doubles. From an SDMX perspective a population count has a measure.
+A source unitless count and a plain typed numeric literal can have the same
+displayed number but different representation and modelling commitments.
+Datatype-sensitive selection preserves that distinction; it cannot repair
+the source model.
+
+## Temporal and spatial context; qualifying statements
+
+A date recorded as 1870 with decade precision is not a claim about a
+particular day of 1870. Precision, calendar model and timezone are part of
+the native structured time representation where supplied. Coordinates
+similarly depend on globe and precision. Preserve native components,
+including bounds, rather than treating them as computational decoration.
+Check their exact RDF encodings against fixtures.
+
+A selectively reduced main statement must not survive as if its excluded
+qualifier or reference had never existed. If an otherwise eligible
+statement has a qualifier value or reference component outside the language
+or unit scope, the conservative default excludes the entire statement
+and emits a meaningful diagnostic. This differs from an ordinary
+out-of-scope main value, which is an expected exclusion. Shared references
+and value nodes can still be retained for other eligible statements;
+closure must not bring excluded statement links back into the graph.
+
+For example, retaining an event date while deleting a qualification about
+the time interval can broaden its meaning. Removing a reference may weaken
+rather than change the proposition, but still changes its evidentiary
+standing. An explicit request to omit qualifiers or references is a distinct
+operation with warnings and recorded consequences. It does not mean that
+the result is fully contextualised.
+
+## A conservative default entity representation
+
+| Structure | Default treatment |
+|---|---|
+| Root and its lexical constituents | Preserve identity, model/type and structural links. |
+| Document / revision metadata | Preserve source identity and available revision; retain raw source separately. |
+| Root property declarations | Preserve when a property is retrieved; retain relevant asserted native predicate roles and formal mappings. |
+| External descriptions | Only selected labels/metadata where explicitly in scope; no recursive external domain graph import. |
+| Main statement links and IDs | Retain selected complete occurrences. |
+| Preferred / normal rank | Preserve original rank; no inferred priority or ordering. |
+| Deprecated rank; BestRank | Exclude by default; omit derived BestRank. |
+| Truthy direct assertions | Omit by default. |
+| Qualifiers and references | Preserve whole selected context; diagnose context loss. |
+| Native structured values | Preserve amount/unit/bounds, time/calendar/precision, globe/precision and other interpretation support as applicable. |
+| Normalised/computational values | Exclude by default; no conversion. |
+| Sitelinks and multilingual metadata | Retain within requested selection; preserve native tags. |
+| Lexical translation statements | Filter by target language only with explicit translation interpretation and language scope. |
+| Unrelated ontology and incidental export material | Exclude, but preserve applicable asserted representation declarations. |
+
+The detailed boundary for external labels, property declarations and
+sitelink metadata needs empirical validation. No default can be described
+as a lossless reconstruction of the entire native export. It should
+reconstruct the *selected* graph, and preserve the original source for
+comparison.
+
+## Semantic diagnostics and justified true control
+
+Users should be able to work without mastering all these advanced issues.
+An unresolved situation must not silently alter the graph or immediately
+prevent useful work. The proposed default is conservative exclusion with
+a warning. Explicit retention of unresolved material also warns; error
+stops after the diagnostic record has been made available. Retention never
+manufactures missing triples.
+
+An ordinary expected exclusion is counted in the log without an individual
+console warning. A loss of context, unsupported encoding, ambiguous code
+mapping, missing language evidence or an inability to interpret an eligible
+statement is different. The resulting warning should identify the issue,
+its consequence, a source coordinate and a pointer to this vignette.
+
+| Situation | Example diagnostic code | Default action |
+|---|---|---|
+| Expected exclusion | `rank_outside_scope`, `main_language_outside_scope` | Exclude, count |
+| Qualifier or reference outside scope | `context_outside_scope` | Exclude statement, warn |
+| Missing necessary native support | `missing_value_support` | Exclude statement, warn |
+| Language / unit mapping cannot be resolved | `mapping_unresolved` | Exclude affected statement, warn |
+| Explicit contextual omission | `context_omitted` | Retain requested reduction, warn |
+| Datatype not safely decoded | `literal_decoding_unavailable` | Preserve lexical token where possible; otherwise diagnose and apply unresolved policy |
+
+An explicit `unresolved = "retain"` only applies to unresolved information,
+not an unequivocal scope exclusion. In `"error"` mode the diagnostic
+record must be accessible even though no candidate graph is returned as
+successful output.
+
+### One RDF dataset, two named graphs
+
+The proposed durable result is an RDF dataset that can be serialised as
+N-Quads. It separates the pruned source graph from the semantic operation
+log. A named graph labels a graph; naming alone is not sufficient to
+represent provenance. The log describes the selection operation, source
+repository, entity, revision/fingerprint, policy, selected graph and
+diagnostic events. It may also record evidence for supplementary retrieval,
+if explicitly allowed.
+
+Use PROV-O for the operation and a small provisional diagnostic vocabulary
+for severity, action, reason, affected statement or component and observed
+value. For illustration (namespace not yet registered):
+
+```text
+<urn:example:diagnostic:1> <urn:wikibaser:diagnostic:code> "context_outside_scope" <urn:example:log> .
+<urn:example:diagnostic:1> <urn:wikibaser:diagnostic:severity> "warning" <urn:example:log> .
+<urn:example:diagnostic:1> <urn:wikibaser:diagnostic:action> "exclude" <urn:example:log> .
+<urn:example:diagnostic:1> <urn:wikibaser:diagnostic:statement> <urn:example:statement:1> <urn:example:log> .
+```
+
+For diagnostics that refer to source blank nodes, identifiers must respect
+document scope; never promote a local blank-node label to a persistent
+source IRI. The convention for naming datasets, empty graphs, individual
+events and operation identity remains experimental.
+
+A separate warning creator queries the log graph (or a faithful relational
+projection of it), groups events and generates meaningful console
+conditions. The log remains authoritative even if a console warning is
+suppressed. A possible warning is:
+
+> 3 statements excluded because qualified values fall outside the selected
+> language scope. Review the diagnostic graph and
+> vignette("bounded-federation", package = "wikibaser").
+
+The operation log is not part of the selected domain graph and does not
+make assertions about the truth of domain knowledge. It is an account
+of how the candidate graph was produced.
+
+## Experimental programme and specification checkpoints
+
+The December experimental reader records RT07–RT12 on Q42, Q5, P31, P279,
+L1 and L2. RT09 retained 14,849 of 54,032 unique-within-document triple
+occurrences while retaining all 1,100 source statement occurrences.
+RT10 and RT11 reconstructed that selected representation from relational
+storage. RT12 selected 16 classification statements, including one
+deprecated occurrence, with zero admissions. The present default changes
+the treatment of deprecated statements; it must not be retroactively
+attributed to those experiments.
+
+RT06 also produced a negative result: delimiter collisions broke the
+long-wide-long invariant, while a separate named-graph representation
+successfully reconstructed 120 occurrences. These observations motivate
+term-sensitive preservation, but they do not prove general semantic
+equivalence or review efficacy.
+
+RT13 starts with controlled examples and, when available, the RT07 archive.
+Record each test as corroborated, not corroborated or not evaluated.
+Failures should prompt a revision of this vignette, not a silent change
+to the expected answer.
+
+| Checkpoint | Experimental question |
+|---|---|
+| E1 Rank and direct view | Can deprecated occurrences and derived markers disappear without losing identities or synthesising a truthy claim? |
+| E2 Literal fidelity | Are different lexical forms, escaped NUL, language tags, typed literals and unitless quantities distinguishable? |
+| E3 Language selection | Are matching ranges and asserted concept-code mappings separate? What happens when evidence is missing? |
+| E4 Quantity and temporal support | Are native units, time precision, bounds and calendar preserved without normalisation? |
+| E5 Context closure | Can an entire affected statement be excluded while support shared by another survives? |
+| E6 Lexical structure | Can forms/senses survive while explicit out-of-scope translations are excluded? |
+| E7 Diagnostics | Do exclude, retain and error generate durable, separately queryable records and useful conditions? |
+| E8 Reconstruction | Can a relational projection reproduce the selected graph, including scoped blank nodes and datatypes? |
+| E9 Real corpus | Which export structures and unresolved cases appear in saved item, property and lexeme documents? |
+
+The first exploratory script implements a narrow controlled slice of these
+checks plus a native corpus inventory. It intentionally does not implement
+the entire proposed function. Actual property declarations, site mapping,
+lexeme-target resolution, no-value encoding, parser edge cases, code
+mapping across supplementary source evidence, and independent RDF graph
+roundtrip merit dedicated follow-up fixtures. A passing fixture is
+evidence for the tested rule only.
+
+The specification is ready for implementation when each retained structure,
+exclusion, unresolved policy, log event and output convention has an
+explicit contract and appropriate fixture; source retrieval, candidate
+selection and destination admission must remain distinct.
+
+## Relation to the research programme
+
+This vignette is also the methodological starting point for a possible
+preprint on datatype-sensitive bounded federation. Its research question
+is whether explicit representation closure, conservative selection and
+semantic diagnostics can make the boundaries of exchange reviewable,
+without universal ontology alignment. The generalisation beyond Wikibase
+requires comparative evidence and a literature review; package-specific
+conventions should not be mistaken for universal RDF rules.
+
+### References and source material
+
+- Antal, Daniel (2026). *Bounded Federation: Reviewable Semantic Exchange
+  between Independently Governed Knowledge Graphs*, working paper,
+  supplied September 2026 source.
+- Antal, Daniel (2026). *Betwixt: Reviewable Relational Projections for
+  Semantic Knowledge Production*, working paper, 22 December source,
+  [Eviota/papers](https://github.com/Eviota/papers).
+- Antal, Daniel (2026). *Experimental Reader — December 2026*,
+  31 December, RT01–RT12; [experiment repository](https://github.com/Eviota/roundtrips).
+- [Wikibase RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format).
+- [RDF 1.1 Concepts](https://www.w3.org/TR/rdf-concepts/) and
+  [N-Quads](https://www.w3.org/TR/n-quads/).
+- [RFC 4647: Matching of Language Tags](https://www.rfc-editor.org/rfc/rfc4647.html).
+- [OntoLex-Lemon](https://www.w3.org/2016/05/ontolex/) and
+  [PROV-O](https://www.w3.org/TR/prov-o/).

@@ -10,7 +10,7 @@ for (id in ids) {
     profile = "entity-wide",
     language_codes = c("en", "hu", "nl")
   )
-  
+
   path <- file.path(fixture_dir, paste0(id, ".nt.gz"))
   con <- gzfile(path, open = "wb", compression = 9)
   writeLines(

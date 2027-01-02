@@ -1,0 +1,6 @@
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:rootPredicate> <http://www.w3.org/2000/01/rdf-schema#label> .
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:rootPredicate> <http://schema.org/description> .
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:rootPredicate> <http://www.w3.org/2004/02/skos/core#altLabel> .
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:assertionMapping> <http://wikiba.se/ontology#directClaim> .
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:propertyPredicate> <http://www.w3.org/2000/01/rdf-schema#label> .
+<urn:wikibaser:profile:entity-wide> <urn:wikibaser:profile:valuePredicate> <http://www.w3.org/2000/01/rdf-schema#label> .

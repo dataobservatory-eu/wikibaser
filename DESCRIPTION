@@ -20,8 +20,10 @@ Depends:
 Imports: 
     cli,
     curl,
+    dataset,
     httr2,
     jsonlite,
+    ntriples,
     tibble,
     tidyr
 Suggests: 

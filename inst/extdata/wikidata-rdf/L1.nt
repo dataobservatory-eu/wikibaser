@@ -1,0 +1,59 @@
+<http://www.wikidata.org/entity/P1343> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1343> .
+<http://www.wikidata.org/entity/P7525> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7525> .
+<http://www.wikidata.org/entity/P11062> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11062> .
+<http://www.wikidata.org/entity/P5185> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5185> .
+<http://www.wikidata.org/entity/P2348> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2348> .
+<http://www.wikidata.org/entity/P5402> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5402> .
+<http://www.wikidata.org/entity/P31> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P31> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q7164210> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q130426181> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q130443067> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q131985649> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q124101282> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q133176543> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q135644866> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P7525> "302" .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P11062> "o0023997" .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P5185> <http://www.wikidata.org/entity/Q67372736> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q110209550> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q110209565> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q419594> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q114868851> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q109384761> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q1471568> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q114868919> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q16530848> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q114869081> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q114869307> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q115667399> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P2348> <http://www.wikidata.org/entity/Q428995> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P5402> <http://www.wikidata.org/entity/L732940> .
+<http://www.wikidata.org/entity/L1> <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q1084> .
+<http://www.wikidata.org/entity/P1343> <http://www.w3.org/2000/01/rdf-schema#label> "described by source"@en .
+<http://www.wikidata.org/entity/P7525> <http://www.w3.org/2000/01/rdf-schema#label> "ePSD ID"@en .
+<http://www.wikidata.org/entity/P11062> <http://www.w3.org/2000/01/rdf-schema#label> "ePSD2 ID"@en .
+<http://www.wikidata.org/entity/P5185> <http://www.w3.org/2000/01/rdf-schema#label> "grammatical gender"@en .
+<http://www.wikidata.org/entity/P2348> <http://www.w3.org/2000/01/rdf-schema#label> "time period"@en .
+<http://www.wikidata.org/entity/P5402> <http://www.w3.org/2000/01/rdf-schema#label> "homograph lexeme"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en .
+<http://www.wikidata.org/entity/Q7164210> <http://www.w3.org/2000/01/rdf-schema#label> "Pennsylvania Sumerian Dictionary"@en .
+<http://www.wikidata.org/entity/Q130426181> <http://www.w3.org/2000/01/rdf-schema#label> "Sumerian Lexicon Version 3.0"@en .
+<http://www.wikidata.org/entity/Q130443067> <http://www.w3.org/2000/01/rdf-schema#label> "Sumerian Lexicon"@en .
+<http://www.wikidata.org/entity/Q131985649> <http://www.w3.org/2000/01/rdf-schema#label> "Glossaire sum\u00E9rien-francais"@en .
+<http://www.wikidata.org/entity/Q124101282> <http://www.w3.org/2000/01/rdf-schema#label> "An Annotated Sumerian Dictionary"@en .
+<http://www.wikidata.org/entity/Q133176543> <http://www.w3.org/2000/01/rdf-schema#label> "Elementary Sumerian Glossary 3.1"@en .
+<http://www.wikidata.org/entity/Q135644866> <http://www.w3.org/2000/01/rdf-schema#label> "The Sumerian Loanwords In Old-Babylonian Akkadian"@en .
+<http://www.wikidata.org/entity/Q67372736> <http://www.w3.org/2000/01/rdf-schema#label> "personal"@en .
+<http://www.wikidata.org/entity/Q110209550> <http://www.w3.org/2000/01/rdf-schema#label> "Early Dynastic IIIa"@en .
+<http://www.wikidata.org/entity/Q110209565> <http://www.w3.org/2000/01/rdf-schema#label> "Early Dynastic IIIb"@en .
+<http://www.wikidata.org/entity/Q419594> <http://www.w3.org/2000/01/rdf-schema#label> "Akkad period"@en .
+<http://www.wikidata.org/entity/Q114868851> <http://www.w3.org/2000/01/rdf-schema#label> "Lagash II Period"@en .
+<http://www.wikidata.org/entity/Q109384761> <http://www.w3.org/2000/01/rdf-schema#label> "Ur III period"@en .
+<http://www.wikidata.org/entity/Q1471568> <http://www.w3.org/2000/01/rdf-schema#label> "Old Babylonian Period"@en .
+<http://www.wikidata.org/entity/Q114868919> <http://www.w3.org/2000/01/rdf-schema#label> "Middle Assyrian Period"@en .
+<http://www.wikidata.org/entity/Q16530848> <http://www.w3.org/2000/01/rdf-schema#label> "Middle Babylonian period"@en .
+<http://www.wikidata.org/entity/Q114869081> <http://www.w3.org/2000/01/rdf-schema#label> "Neo Assyrian Period"@en .
+<http://www.wikidata.org/entity/Q114869307> <http://www.w3.org/2000/01/rdf-schema#label> "Neo Babylonian Period"@en .
+<http://www.wikidata.org/entity/Q115667399> <http://www.w3.org/2000/01/rdf-schema#label> "Persian period"@en .
+<http://www.wikidata.org/entity/Q428995> <http://www.w3.org/2000/01/rdf-schema#label> "Hellenistic period"@en .
+<http://www.wikidata.org/entity/Q1084> <http://www.w3.org/2000/01/rdf-schema#label> "noun"@en .

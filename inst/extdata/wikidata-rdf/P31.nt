@@ -1,0 +1,133 @@
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "oszt\u00E1ly, amelynek p\u00E9ld\u00E1nya"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "is een"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en-ca .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en-gb .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en-us .
+<http://www.wikidata.org/entity/P31> <http://schema.org/description> "type to which this subject corresponds/belongs. Different from P279 (subclass of); for example: K2 is an instance of mountain; volcano is a subclass of mountain"@en .
+<http://www.wikidata.org/entity/P31> <http://schema.org/description> "a csoport, amelynek az elem egy p\u00E9ld\u00E1nya vagy tagja; nem egyenl\u0151 a P279 (aloszt\u00E1lya ennek) tulajdons\u00E1ggal. P\u00E9lda: a K2 a hegynek egy p\u00E9ld\u00E1nya; a vulk\u00E1n egy aloszt\u00E1lya a hegynek (\u00E9s p\u00E9ld\u00E1nya a vulk\u00E1ni k\u00E9pz\u0151dm\u00E9nynek)"@hu .
+<http://www.wikidata.org/entity/P31> <http://schema.org/description> "die klasse waarvan dit onderwerp een bepaald voorbeeld en lid is; verschilt van P279 (subklasse van); bijvoorbeeld: K2 is een instantie van berg; vulkaan is een subklasse van berg"@nl .
+<http://www.wikidata.org/entity/P31> <http://schema.org/description> "that class of which this subject is a particular example and member; different from P279 (subclass of); for example: K2 is an instance of mountain; volcano is a subclass of mountain (and an instance of volcanic landform)"@en-gb .
+<http://www.wikidata.org/entity/P31> <http://schema.org/description> "type to which this subject corresponds/belongs. Different from P279 (subclass of); for example: K2 is an instance of mountain; volcanoes form a subclass of mountains"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is a"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is an"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is a[n]"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "unique individual of"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "unitary element of class"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "type"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "example of"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is of type"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "has type"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "item of type"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "was a[n]"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "will be a[n] (use 'nature of statement' = 'expected')"@en .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "instantie van"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "was een"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "exemplaar van (algemeen)"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is een uniek exemplaar van"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "instance van"@nl .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "kateg\u00F3ria"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "p\u00E9ld\u00E1nya ennek"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "p\u00E9lda erre"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "t\u00EDpus"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "oszt\u00E1ly"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "ez egy"@hu .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is a"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is an"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "unique individual of"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "unitary element of class"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "type"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "example of"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "is of type"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "has type"@en-us .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2004/02/skos/core#altLabel> "item of type"@en-us .
+<http://www.wikidata.org/entity/P31> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P31> .
+<http://www.wikidata.org/entity/P1628> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1628> .
+<http://www.wikidata.org/entity/P1855> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1855> .
+<http://www.wikidata.org/entity/P1896> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1896> .
+<http://www.wikidata.org/entity/P1659> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1659> .
+<http://www.wikidata.org/entity/P2559> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2559> .
+<http://www.wikidata.org/entity/P2875> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2875> .
+<http://www.wikidata.org/entity/P1629> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1629> .
+<http://www.wikidata.org/entity/P3734> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3734> .
+<http://www.wikidata.org/entity/P3713> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3713> .
+<http://www.wikidata.org/entity/P6609> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6609> .
+<http://www.wikidata.org/entity/P7087> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7087> .
+<http://www.wikidata.org/entity/P8979> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8979> .
+<http://www.wikidata.org/entity/P10787> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10787> .
+<http://www.wikidata.org/entity/P2668> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2668> .
+<http://www.wikidata.org/entity/P11914> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11914> .
+<http://www.wikidata.org/entity/P6104> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6104> .
+<http://www.wikidata.org/entity/P2302> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2302> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1628> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1628> <http://d-nb.info/standards/elementset/gnd#broaderTermInstantial> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1628> <https://sigma.ontologyportal.org/sigma/OWL.jsp?kb=SUMO&flang=OWL&term=instance> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1628> <https://metabase.wikibase.cloud/entity/P5> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1855> <http://www.wikidata.org/entity/Q772466> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1855> <http://www.wikidata.org/entity/Q177866> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1855> <http://www.wikidata.org/entity/Q2225> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1855> <http://www.wikidata.org/entity/Q8023> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1896> <http://www.w3.org/TR/rdf-schema/#ch_type> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P279> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P361> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2559> "subject typically an individual member with a proper name label; different from P279; using this property as a qualifier is deprecated\u2014use P2868 or P3831 instead"@en .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2875> <http://www.wikidata.org/entity/Q20117426> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P1629> <http://www.wikidata.org/entity/Q21503252> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P3734> <http://www.wikidata.org/entity/Q42533274> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P3713> <http://www.wikidata.org/entity/Q32764726> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P6609> <http://www.wikidata.org/entity/P279> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P7087> <http://www.wikidata.org/entity/Q65933034> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P8979> "P14" .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P10787> "P2" .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2668> <http://www.wikidata.org/entity/Q24025284> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P11914> "P3" .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P6104> <http://www.wikidata.org/entity/Q60005226> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q21510851> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q52558054> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q53869507> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q25796498> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q52004125> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q21510864> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q142187155> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q115490628> .
+<http://www.wikidata.org/entity/P31> <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q28326730> .
+<http://www.wikidata.org/entity/P1628> <http://www.w3.org/2000/01/rdf-schema#label> "equivalent property"@en .
+<http://www.wikidata.org/entity/P1855> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property example"@en .
+<http://www.wikidata.org/entity/P1896> <http://www.w3.org/2000/01/rdf-schema#label> "source website for the property"@en .
+<http://www.wikidata.org/entity/P1659> <http://www.w3.org/2000/01/rdf-schema#label> "related Wikidata property"@en .
+<http://www.wikidata.org/entity/P2559> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata usage instructions"@en .
+<http://www.wikidata.org/entity/P2875> <http://www.w3.org/2000/01/rdf-schema#label> "property usage tracking category"@en .
+<http://www.wikidata.org/entity/P1629> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata item of this property"@en .
+<http://www.wikidata.org/entity/P3734> <http://www.w3.org/2000/01/rdf-schema#label> "category for value same as Wikidata"@en .
+<http://www.wikidata.org/entity/P3713> <http://www.w3.org/2000/01/rdf-schema#label> "category for value not in Wikidata"@en .
+<http://www.wikidata.org/entity/P6609> <http://www.w3.org/2000/01/rdf-schema#label> "transitive over"@en .
+<http://www.wikidata.org/entity/P7087> <http://www.w3.org/2000/01/rdf-schema#label> "inverse label item"@en .
+<http://www.wikidata.org/entity/P8979> <http://www.w3.org/2000/01/rdf-schema#label> "DataTrek identifier"@en .
+<http://www.wikidata.org/entity/P10787> <http://www.w3.org/2000/01/rdf-schema#label> "FactGrid property ID"@en .
+<http://www.wikidata.org/entity/P2668> <http://www.w3.org/2000/01/rdf-schema#label> "stability of property value"@en .
+<http://www.wikidata.org/entity/P11914> <http://www.w3.org/2000/01/rdf-schema#label> "Wikibase World ID"@en .
+<http://www.wikidata.org/entity/P6104> <http://www.w3.org/2000/01/rdf-schema#label> "maintained by WikiProject"@en .
+<http://www.wikidata.org/entity/P2302> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property constraint"@en .
+<http://www.wikidata.org/entity/Q772466> <http://www.w3.org/2000/01/rdf-schema#label> "Gachal\u00E1 Emerald"@en .
+<http://www.wikidata.org/entity/Q177866> <http://www.w3.org/2000/01/rdf-schema#label> "lists of communes of France"@en .
+<http://www.wikidata.org/entity/Q2225> <http://www.w3.org/2000/01/rdf-schema#label> "electron"@en .
+<http://www.wikidata.org/entity/Q8023> <http://www.w3.org/2000/01/rdf-schema#label> "Nelson Mandela"@en .
+<http://www.wikidata.org/entity/P279> <http://www.w3.org/2000/01/rdf-schema#label> "subclass of"@en .
+<http://www.wikidata.org/entity/P361> <http://www.w3.org/2000/01/rdf-schema#label> "part of"@en .
+<http://www.wikidata.org/entity/Q20117426> <http://www.w3.org/2000/01/rdf-schema#label> "Category:Pages using Wikidata property P31"@en .
+<http://www.wikidata.org/entity/Q21503252> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en .
+<http://www.wikidata.org/entity/Q42533274> <http://www.w3.org/2000/01/rdf-schema#label> "Category:Template parameter is the same as P31"@en .
+<http://www.wikidata.org/entity/Q32764726> <http://www.w3.org/2000/01/rdf-schema#label> "Category:P31 not in Wikidata"@en .
+<http://www.wikidata.org/entity/Q65933034> <http://www.w3.org/2000/01/rdf-schema#label> "has instance"@en .
+<http://www.wikidata.org/entity/Q24025284> <http://www.w3.org/2000/01/rdf-schema#label> "sometimes changes"@en .
+<http://www.wikidata.org/entity/Q60005226> <http://www.w3.org/2000/01/rdf-schema#label> "WikiProject Ontology"@en .
+<http://www.wikidata.org/entity/Q21510851> <http://www.w3.org/2000/01/rdf-schema#label> "allowed qualifiers constraint"@en .
+<http://www.wikidata.org/entity/Q52558054> <http://www.w3.org/2000/01/rdf-schema#label> "none-of constraint"@en .
+<http://www.wikidata.org/entity/Q53869507> <http://www.w3.org/2000/01/rdf-schema#label> "property scope constraint"@en .
+<http://www.wikidata.org/entity/Q25796498> <http://www.w3.org/2000/01/rdf-schema#label> "contemporary constraint"@en .
+<http://www.wikidata.org/entity/Q52004125> <http://www.w3.org/2000/01/rdf-schema#label> "allowed-entity-types constraint"@en .
+<http://www.wikidata.org/entity/Q21510864> <http://www.w3.org/2000/01/rdf-schema#label> "value-requires-statement constraint"@en .
+<http://www.wikidata.org/entity/Q142187155> <http://www.w3.org/2000/01/rdf-schema#label> "none-of-class constraint"@en .
+<http://www.wikidata.org/entity/Q115490628> <http://www.w3.org/2000/01/rdf-schema#label> "fundamental Wikidata entity"@en .
+<http://www.wikidata.org/entity/Q28326730> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property for the relationship of the element to its class"@en .

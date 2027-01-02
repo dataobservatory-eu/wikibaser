@@ -1,0 +1,1055 @@
+<http://www.wikidata.org/entity/Q42> <http://www.w3.org/2000/01/rdf-schema#label> "Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "British science fiction writer and humorist"@en .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "English science fiction writer and humourist (1952\u20132001)"@en-gb .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "Engels schrijver (1952\u20132001)"@nl .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "(1952\u20132001) angol \u00EDr\u00F3 \u00E9s humorista"@hu .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "English writer"@en-ca .
+<http://www.wikidata.org/entity/Q42> <http://schema.org/description> "English science fiction writer and humorist (1952\u20132001)"@en-us .
+<http://www.wikidata.org/entity/P31> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P31> .
+<http://www.wikidata.org/entity/P21> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P21> .
+<http://www.wikidata.org/entity/P106> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P106> .
+<http://www.wikidata.org/entity/P800> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P800> .
+<http://www.wikidata.org/entity/P569> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P569> .
+<http://www.wikidata.org/entity/P19> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P19> .
+<http://www.wikidata.org/entity/P570> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P570> .
+<http://www.wikidata.org/entity/P1196> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1196> .
+<http://www.wikidata.org/entity/P509> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P509> .
+<http://www.wikidata.org/entity/P20> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P20> .
+<http://www.wikidata.org/entity/P119> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P119> .
+<http://www.wikidata.org/entity/P1442> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1442> .
+<http://www.wikidata.org/entity/P1015> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1015> .
+<http://www.wikidata.org/entity/P735> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P735> .
+<http://www.wikidata.org/entity/P734> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P734> .
+<http://www.wikidata.org/entity/P27> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P27> .
+<http://www.wikidata.org/entity/P103> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P103> .
+<http://www.wikidata.org/entity/P1368> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1368> .
+<http://www.wikidata.org/entity/P244> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P244> .
+<http://www.wikidata.org/entity/P947> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P947> .
+<http://www.wikidata.org/entity/P214> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P214> .
+<http://www.wikidata.org/entity/P345> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P345> .
+<http://www.wikidata.org/entity/P373> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P373> .
+<http://www.wikidata.org/entity/P349> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P349> .
+<http://www.wikidata.org/entity/P268> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P268> .
+<http://www.wikidata.org/entity/P227> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P227> .
+<http://www.wikidata.org/entity/P535> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P535> .
+<http://www.wikidata.org/entity/P22> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P22> .
+<http://www.wikidata.org/entity/P25> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P25> .
+<http://www.wikidata.org/entity/P40> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P40> .
+<http://www.wikidata.org/entity/P906> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P906> .
+<http://www.wikidata.org/entity/P1006> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1006> .
+<http://www.wikidata.org/entity/P949> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P949> .
+<http://www.wikidata.org/entity/P646> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P646> .
+<http://www.wikidata.org/entity/P108> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P108> .
+<http://www.wikidata.org/entity/P998> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P998> .
+<http://www.wikidata.org/entity/P1233> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1233> .
+<http://www.wikidata.org/entity/P1284> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1284> .
+<http://www.wikidata.org/entity/P866> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P866> .
+<http://www.wikidata.org/entity/P1695> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1695> .
+<http://www.wikidata.org/entity/P1816> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1816> .
+<http://www.wikidata.org/entity/P1263> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1263> .
+<http://www.wikidata.org/entity/P271> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P271> .
+<http://www.wikidata.org/entity/P856> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P856> .
+<http://www.wikidata.org/entity/P1411> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1411> .
+<http://www.wikidata.org/entity/P1953> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1953> .
+<http://www.wikidata.org/entity/P648> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P648> .
+<http://www.wikidata.org/entity/P1258> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1258> .
+<http://www.wikidata.org/entity/P2191> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2191> .
+<http://www.wikidata.org/entity/P1266> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1266> .
+<http://www.wikidata.org/entity/P2019> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2019> .
+<http://www.wikidata.org/entity/P2188> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2188> .
+<http://www.wikidata.org/entity/P2168> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2168> .
+<http://www.wikidata.org/entity/P1315> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1315> .
+<http://www.wikidata.org/entity/P2163> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2163> .
+<http://www.wikidata.org/entity/P1417> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1417> .
+<http://www.wikidata.org/entity/P2611> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2611> .
+<http://www.wikidata.org/entity/P2435> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2435> .
+<http://www.wikidata.org/entity/P2604> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2604> .
+<http://www.wikidata.org/entity/P2387> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2387> .
+<http://www.wikidata.org/entity/P2626> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2626> .
+<http://www.wikidata.org/entity/P2605> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2605> .
+<http://www.wikidata.org/entity/P2963> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2963> .
+<http://www.wikidata.org/entity/P910> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P910> .
+<http://www.wikidata.org/entity/P3106> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3106> .
+<http://www.wikidata.org/entity/P1303> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1303> .
+<http://www.wikidata.org/entity/P2469> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2469> .
+<http://www.wikidata.org/entity/P3373> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3373> .
+<http://www.wikidata.org/entity/P3417> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3417> .
+<http://www.wikidata.org/entity/P3430> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3430> .
+<http://www.wikidata.org/entity/P1617> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1617> .
+<http://www.wikidata.org/entity/P2048> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2048> .
+<http://www.wikidata.org/entity/P3222> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3222> .
+<http://www.wikidata.org/entity/P109> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P109> .
+<http://www.wikidata.org/entity/P4193> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4193> .
+<http://www.wikidata.org/entity/P136> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P136> .
+<http://www.wikidata.org/entity/P4431> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4431> .
+<http://www.wikidata.org/entity/P2607> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2607> .
+<http://www.wikidata.org/entity/P1415> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1415> .
+<http://www.wikidata.org/entity/P2949> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2949> .
+<http://www.wikidata.org/entity/P3154> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3154> .
+<http://www.wikidata.org/entity/P3630> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3630> .
+<http://www.wikidata.org/entity/P1280> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1280> .
+<http://www.wikidata.org/entity/P2734> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2734> .
+<http://www.wikidata.org/entity/P26> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P26> .
+<http://www.wikidata.org/entity/P5019> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5019> .
+<http://www.wikidata.org/entity/P463> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P463> .
+<http://www.wikidata.org/entity/P2600> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2600> .
+<http://www.wikidata.org/entity/P5337> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5337> .
+<http://www.wikidata.org/entity/P5357> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5357> .
+<http://www.wikidata.org/entity/P5365> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5365> .
+<http://www.wikidata.org/entity/P5408> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5408> .
+<http://www.wikidata.org/entity/P5570> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5570> .
+<http://www.wikidata.org/entity/P1580> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1580> .
+<http://www.wikidata.org/entity/P5587> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5587> .
+<http://www.wikidata.org/entity/P3365> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3365> .
+<http://www.wikidata.org/entity/P269> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P269> .
+<http://www.wikidata.org/entity/P213> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P213> .
+<http://www.wikidata.org/entity/P691> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P691> .
+<http://www.wikidata.org/entity/P950> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P950> .
+<http://www.wikidata.org/entity/P1670> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1670> .
+<http://www.wikidata.org/entity/P409> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P409> .
+<http://www.wikidata.org/entity/P396> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P396> .
+<http://www.wikidata.org/entity/P1207> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1207> .
+<http://www.wikidata.org/entity/P1005> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1005> .
+<http://www.wikidata.org/entity/P1375> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1375> .
+<http://www.wikidata.org/entity/P1412> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1412> .
+<http://www.wikidata.org/entity/P5247> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5247> .
+<http://www.wikidata.org/entity/P5905> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5905> .
+<http://www.wikidata.org/entity/P6839> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6839> .
+<http://www.wikidata.org/entity/P4342> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4342> .
+<http://www.wikidata.org/entity/P4785> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4785> .
+<http://www.wikidata.org/entity/P485> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P485> .
+<http://www.wikidata.org/entity/P7029> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7029> .
+<http://www.wikidata.org/entity/P5034> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5034> .
+<http://www.wikidata.org/entity/P7433> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7433> .
+<http://www.wikidata.org/entity/P7400> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7400> .
+<http://www.wikidata.org/entity/P7704> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7704> .
+<http://www.wikidata.org/entity/P3762> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3762> .
+<http://www.wikidata.org/entity/P3065> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3065> .
+<http://www.wikidata.org/entity/P3846> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3846> .
+<http://www.wikidata.org/entity/P7293> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7293> .
+<http://www.wikidata.org/entity/P7700> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7700> .
+<http://www.wikidata.org/entity/P1890> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1890> .
+<http://www.wikidata.org/entity/P4619> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4619> .
+<http://www.wikidata.org/entity/P6394> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6394> .
+<http://www.wikidata.org/entity/P4839> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4839> .
+<http://www.wikidata.org/entity/P2581> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2581> .
+<http://www.wikidata.org/entity/P5284> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5284> .
+<http://www.wikidata.org/entity/P4862> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4862> .
+<http://www.wikidata.org/entity/P7661> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7661> .
+<http://www.wikidata.org/entity/P3913> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3913> .
+<http://www.wikidata.org/entity/P7214> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7214> .
+<http://www.wikidata.org/entity/P4666> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4666> .
+<http://www.wikidata.org/entity/P7215> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7215> .
+<http://www.wikidata.org/entity/P5233> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5233> .
+<http://www.wikidata.org/entity/P5033> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5033> .
+<http://www.wikidata.org/entity/P3305> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3305> .
+<http://www.wikidata.org/entity/P7745> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7745> .
+<http://www.wikidata.org/entity/P6464> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6464> .
+<http://www.wikidata.org/entity/P7300> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7300> .
+<http://www.wikidata.org/entity/P4657> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4657> .
+<http://www.wikidata.org/entity/P5534> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5534> .
+<http://www.wikidata.org/entity/P4985> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4985> .
+<http://www.wikidata.org/entity/P3845> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3845> .
+<http://www.wikidata.org/entity/P2638> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2638> .
+<http://www.wikidata.org/entity/P1712> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1712> .
+<http://www.wikidata.org/entity/P6119> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6119> .
+<http://www.wikidata.org/entity/P5340> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5340> .
+<http://www.wikidata.org/entity/P4438> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4438> .
+<http://www.wikidata.org/entity/P4326> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4326> .
+<http://www.wikidata.org/entity/P4768> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4768> .
+<http://www.wikidata.org/entity/P3142> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3142> .
+<http://www.wikidata.org/entity/P3136> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3136> .
+<http://www.wikidata.org/entity/P4782> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4782> .
+<http://www.wikidata.org/entity/P3145> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3145> .
+<http://www.wikidata.org/entity/P5882> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5882> .
+<http://www.wikidata.org/entity/P6327> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6327> .
+<http://www.wikidata.org/entity/P6517> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6517> .
+<http://www.wikidata.org/entity/P1728> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1728> .
+<http://www.wikidata.org/entity/P7195> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7195> .
+<http://www.wikidata.org/entity/P2722> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2722> .
+<http://www.wikidata.org/entity/P2373> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2373> .
+<http://www.wikidata.org/entity/P6351> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6351> .
+<http://www.wikidata.org/entity/P2850> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2850> .
+<http://www.wikidata.org/entity/P3192> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3192> .
+<http://www.wikidata.org/entity/P6874> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6874> .
+<http://www.wikidata.org/entity/P5404> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5404> .
+<http://www.wikidata.org/entity/P1828> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1828> .
+<http://www.wikidata.org/entity/P7154> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7154> .
+<http://www.wikidata.org/entity/P4198> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4198> .
+<http://www.wikidata.org/entity/P6972> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6972> .
+<http://www.wikidata.org/entity/P7071> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7071> .
+<http://www.wikidata.org/entity/P3479> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3479> .
+<http://www.wikidata.org/entity/P7284> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7284> .
+<http://www.wikidata.org/entity/P6620> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6620> .
+<http://www.wikidata.org/entity/P4204> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4204> .
+<http://www.wikidata.org/entity/P7506> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7506> .
+<http://www.wikidata.org/entity/P3341> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3341> .
+<http://www.wikidata.org/entity/P7803> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7803> .
+<http://www.wikidata.org/entity/P3388> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3388> .
+<http://www.wikidata.org/entity/P2087> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2087> .
+<http://www.wikidata.org/entity/P7369> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7369> .
+<http://www.wikidata.org/entity/P6298> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6298> .
+<http://www.wikidata.org/entity/P2889> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2889> .
+<http://www.wikidata.org/entity/P6886> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6886> .
+<http://www.wikidata.org/entity/P1424> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1424> .
+<http://www.wikidata.org/entity/P7902> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7902> .
+<http://www.wikidata.org/entity/P8179> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8179> .
+<http://www.wikidata.org/entity/P3348> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3348> .
+<http://www.wikidata.org/entity/P8189> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8189> .
+<http://www.wikidata.org/entity/P7699> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7699> .
+<http://www.wikidata.org/entity/P3984> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3984> .
+<http://www.wikidata.org/entity/P8287> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8287> .
+<http://www.wikidata.org/entity/P8125> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8125> .
+<http://www.wikidata.org/entity/P4359> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4359> .
+<http://www.wikidata.org/entity/P8408> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8408> .
+<http://www.wikidata.org/entity/P6262> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6262> .
+<http://www.wikidata.org/entity/P4789> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P4789> .
+<http://www.wikidata.org/entity/P2021> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2021> .
+<http://www.wikidata.org/entity/P6868> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6868> .
+<http://www.wikidata.org/entity/P8849> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8849> .
+<http://www.wikidata.org/entity/P8851> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8851> .
+<http://www.wikidata.org/entity/P5297> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5297> .
+<http://www.wikidata.org/entity/P8895> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8895> .
+<http://www.wikidata.org/entity/P7763> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7763> .
+<http://www.wikidata.org/entity/P1889> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1889> .
+<http://www.wikidata.org/entity/P172> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P172> .
+<http://www.wikidata.org/entity/P937> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P937> .
+<http://www.wikidata.org/entity/P742> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P742> .
+<http://www.wikidata.org/entity/P8385> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8385> .
+<http://www.wikidata.org/entity/P9100> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9100> .
+<http://www.wikidata.org/entity/P9196> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9196> .
+<http://www.wikidata.org/entity/P9251> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9251> .
+<http://www.wikidata.org/entity/P9307> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9307> .
+<http://www.wikidata.org/entity/P1340> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1340> .
+<http://www.wikidata.org/entity/P101> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P101> .
+<http://www.wikidata.org/entity/P1813> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1813> .
+<http://www.wikidata.org/entity/P166> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P166> .
+<http://www.wikidata.org/entity/P9807> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9807> .
+<http://www.wikidata.org/entity/P9743> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9743> .
+<http://www.wikidata.org/entity/P1149> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1149> .
+<http://www.wikidata.org/entity/P9918> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9918> .
+<http://www.wikidata.org/entity/P9995> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9995> .
+<http://www.wikidata.org/entity/P9984> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9984> .
+<http://www.wikidata.org/entity/P7084> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7084> .
+<http://www.wikidata.org/entity/P6173> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6173> .
+<http://www.wikidata.org/entity/P18> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P18> .
+<http://www.wikidata.org/entity/P7775> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7775> .
+<http://www.wikidata.org/entity/P10069> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10069> .
+<http://www.wikidata.org/entity/P8292> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8292> .
+<http://www.wikidata.org/entity/P10266> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10266> .
+<http://www.wikidata.org/entity/P8313> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8313> .
+<http://www.wikidata.org/entity/P10291> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10291> .
+<http://www.wikidata.org/entity/P3368> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3368> .
+<http://www.wikidata.org/entity/P10387> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10387> .
+<http://www.wikidata.org/entity/P10553> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10553> .
+<http://www.wikidata.org/entity/P9965> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9965> .
+<http://www.wikidata.org/entity/P10337> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10337> .
+<http://www.wikidata.org/entity/P7502> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7502> .
+<http://www.wikidata.org/entity/P1477> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1477> .
+<http://www.wikidata.org/entity/P1559> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1559> .
+<http://www.wikidata.org/entity/P6329> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6329> .
+<http://www.wikidata.org/entity/P5008> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5008> .
+<http://www.wikidata.org/entity/P11194> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11194> .
+<http://www.wikidata.org/entity/P11345> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11345> .
+<http://www.wikidata.org/entity/P10302> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10302> .
+<http://www.wikidata.org/entity/P11496> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11496> .
+<http://www.wikidata.org/entity/P7303> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7303> .
+<http://www.wikidata.org/entity/P11249> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11249> .
+<http://www.wikidata.org/entity/P9171> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9171> .
+<http://www.wikidata.org/entity/P140> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P140> .
+<http://www.wikidata.org/entity/P11686> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11686> .
+<http://www.wikidata.org/entity/P11683> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11683> .
+<http://www.wikidata.org/entity/P5695> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5695> .
+<http://www.wikidata.org/entity/P10832> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10832> .
+<http://www.wikidata.org/entity/P3204> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3204> .
+<http://www.wikidata.org/entity/P11180> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11180> .
+<http://www.wikidata.org/entity/P11158> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11158> .
+<http://www.wikidata.org/entity/P11182> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11182> .
+<http://www.wikidata.org/entity/P69> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P69> .
+<http://www.wikidata.org/entity/P9802> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9802> .
+<http://www.wikidata.org/entity/P9247> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9247> .
+<http://www.wikidata.org/entity/P11120> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11120> .
+<http://www.wikidata.org/entity/P12098> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12098> .
+<http://www.wikidata.org/entity/P10227> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10227> .
+<http://www.wikidata.org/entity/P11386> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P11386> .
+<http://www.wikidata.org/entity/P8504> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8504> .
+<http://www.wikidata.org/entity/P12582> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12582> .
+<http://www.wikidata.org/entity/P9707> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9707> .
+<http://www.wikidata.org/entity/P12627> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12627> .
+<http://www.wikidata.org/entity/P12836> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12836> .
+<http://www.wikidata.org/entity/P2031> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2031> .
+<http://www.wikidata.org/entity/P3553> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3553> .
+<http://www.wikidata.org/entity/P12204> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12204> .
+<http://www.wikidata.org/entity/P13049> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13049> .
+<http://www.wikidata.org/entity/P989> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P989> .
+<http://www.wikidata.org/entity/P10608> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10608> .
+<http://www.wikidata.org/entity/P6005> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6005> .
+<http://www.wikidata.org/entity/P12871> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12871> .
+<http://www.wikidata.org/entity/P9964> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9964> .
+<http://www.wikidata.org/entity/P5562> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5562> .
+<http://www.wikidata.org/entity/P12153> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12153> .
+<http://www.wikidata.org/entity/P13427> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13427> .
+<http://www.wikidata.org/entity/P13437> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13437> .
+<http://www.wikidata.org/entity/P973> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P973> .
+<http://www.wikidata.org/entity/P13591> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13591> .
+<http://www.wikidata.org/entity/P12854> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12854> .
+<http://www.wikidata.org/entity/P5361> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5361> .
+<http://www.wikidata.org/entity/P551> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P551> .
+<http://www.wikidata.org/entity/P13951> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13951> .
+<http://www.wikidata.org/entity/P10400> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10400> .
+<http://www.wikidata.org/entity/P14178> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14178> .
+<http://www.wikidata.org/entity/P14225> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14225> .
+<http://www.wikidata.org/entity/P1343> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1343> .
+<http://www.wikidata.org/entity/P5917> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5917> .
+<http://www.wikidata.org/entity/P13337> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13337> .
+<http://www.wikidata.org/entity/P14412> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14412> .
+<http://www.wikidata.org/entity/P12458> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12458> .
+<http://www.wikidata.org/entity/P14436> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14436> .
+<http://www.wikidata.org/entity/P14470> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14470> .
+<http://www.wikidata.org/entity/P9322> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P9322> .
+<http://www.wikidata.org/entity/P14565> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14565> .
+<http://www.wikidata.org/entity/P14566> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14566> .
+<http://www.wikidata.org/entity/P14583> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14583> .
+<http://www.wikidata.org/entity/P14640> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14640> .
+<http://www.wikidata.org/entity/P10757> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10757> .
+<http://www.wikidata.org/entity/P8969> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8969> .
+<http://www.wikidata.org/entity/P14724> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14724> .
+<http://www.wikidata.org/entity/P2032> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2032> .
+<http://www.wikidata.org/entity/P13992> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13992> .
+<http://www.wikidata.org/entity/P14750> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14750> .
+<http://www.wikidata.org/entity/P7553> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7553> .
+<http://www.wikidata.org/entity/P3390> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3390> .
+<http://www.wikidata.org/entity/P10234> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10234> .
+<http://www.wikidata.org/entity/P434> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P434> .
+<http://www.wikidata.org/entity/P14941> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14941> .
+<http://www.wikidata.org/entity/P8980> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P8980> .
+<http://www.wikidata.org/entity/P7356> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7356> .
+<http://www.wikidata.org/entity/P13151> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13151> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q5> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P21> <http://www.wikidata.org/entity/Q6581097> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q214917> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q28389> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q6625963> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q4853732> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q18844224> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q245068> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q36180> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P106> <http://www.wikidata.org/entity/Q639669> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P800> <http://www.wikidata.org/entity/Q25169> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P800> <http://www.wikidata.org/entity/Q20736364> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P800> <http://www.wikidata.org/entity/Q7758404> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P569> "1952-03-11T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P19> <http://www.wikidata.org/entity/Q350> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P570> "2001-05-11T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1196> <http://www.wikidata.org/entity/Q3739104> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P509> <http://www.wikidata.org/entity/Q12152> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P20> <http://www.wikidata.org/entity/Q159288> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P119> <http://www.wikidata.org/entity/Q533697> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1442> <http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20Adams%27%20gravestone.jpg> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1015> "90196888" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P735> <http://www.wikidata.org/entity/Q463035> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P735> <http://www.wikidata.org/entity/Q19688263> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P734> <http://www.wikidata.org/entity/Q351735> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P27> <http://www.wikidata.org/entity/Q145> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P103> <http://www.wikidata.org/entity/Q1860> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1368> "000057405" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P244> "n80076765" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P947> "000002833" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P214> "113230702" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P345> "nm0010930" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P373> "Douglas Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P349> "00430962" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P268> "11888092r" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P227> "119033364" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P535> "22814" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P22> <http://www.wikidata.org/entity/Q14623675> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P25> <http://www.wikidata.org/entity/Q14623678> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P40> <http://www.wikidata.org/entity/Q14623683> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P906> "230807" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1006> "068744307" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1006> "339433876" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P949> "000163846" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P646> "/m/0282x" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P108> <http://www.wikidata.org/entity/Q9531> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P108> <http://www.wikidata.org/entity/Q3520623> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P998> "Arts/Literature/Authors/A/Adams,_Douglas/" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1233> "122" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1284> "00000020676" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P866> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1695> "a0000001157306" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1816> "mp60152" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1263> "731/000023662" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P271> "DA07517784" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P856> <https://douglasadams.com> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1411> <http://www.wikidata.org/entity/Q3414212> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1411> <http://www.wikidata.org/entity/Q2576795> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1953> "134923" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P648> "OL272947A" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1258> "celebrity/douglas_adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2191> "10014" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1266> "97049" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2019> "p279442" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2188> "45993" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2168> "271209" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1315> "847711" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2163> "56544" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2163> "1775523" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1417> "biography/Douglas-Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2611> "douglas_adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2435> "208947" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2604> "246164" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2387> "1289170" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2626> "159696" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2605> "39534" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2963> "4" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P910> <http://www.wikidata.org/entity/Q8935487> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3106> "books/douglasadams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1303> <http://www.wikidata.org/entity/Q6607> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2469> "238p" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3373> <http://www.wikidata.org/entity/Q14623673> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3417> "Douglas-Adams-4" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3430> "w65h7md1" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1617> "aa075cb6-75bf-46d8-b0bf-9751d6c04c93" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2048> "+1.96"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3222> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P109> <http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20Adams%20signature.svg> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4193> "Douglas_Noel_Adams_(1952-2001)" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P136> <http://www.wikidata.org/entity/Q24925> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P136> <http://www.wikidata.org/entity/Q40831> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P136> <http://www.wikidata.org/entity/Q128758> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4431> "douglas-adams-61st-birthday" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2607> "307812da-da11-4ee5-a906-31e5ce9694bb" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1415> "75853" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2949> "Adams-32825" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3154> "adamsdou" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3630> "2627" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1280> "6050147" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2734> "AdamsDouglas" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P26> <http://www.wikidata.org/entity/Q14623681> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5019> "adams-douglas-noel" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P463> <http://www.wikidata.org/entity/Q857679> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P463> <http://www.wikidata.org/entity/Q5610831> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2600> "6000000050650155828" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5337> "CAAqJQgKIh9DQkFTRVFvSUwyMHZNREk0TW5nU0JXVnVMVWRDS0FBUAE" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5357> "adams_douglas" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5365> "42" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5408> "a/douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5570> "143" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1580> "a1221374" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5587> "1zcfh30k0gr4zxt" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3365> "douglas-noel-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P269> "026677636" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P213> "0000000080456315" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P691> "jn19990000029" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P950> "XX1149955" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1670> "0052C2705" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P409> "35163268" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P396> "RAVV034417" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1207> "n94004172" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1005> "68537" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1375> "000010283" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1412> <http://www.wikidata.org/entity/Q1860> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5247> "3040-1126" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5905> "4040-45935" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6839> "Creator/DouglasAdams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4342> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4785> "47671" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P485> <http://www.wikidata.org/entity/Q67074906> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7029> "770139179" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7029> "770139180" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5034> "KAC200300379" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7433> "25" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7400> "adamsdouglas-1" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7704> "agent/base/59925" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3762> "140290" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3065> "A002907983" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3846> "87097968038642" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7293> "9810669145205606" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7700> "vtls005710289" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1890> "000750942" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4619> "000592321" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6394> "a1112474x" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4839> "Entity[\"Person\", \"DouglasAdams::gh8qf\"]" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2581> "03688580n" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5284> "1032346" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4862> "B000AQ2A84" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7661> "74033" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3913> "337" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7214> "753186" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4666> "23878" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7215> "46398" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5233> "a38" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5033> "160192" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3305> "199918" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7745> "183956" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6464> "898203" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7300> "59932" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4657> "432740401" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5534> "52843" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4985> "52843" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3845> "665243" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2638> "people/douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1712> "person/douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6119> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5340> "278771" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4438> "4ce2ba117755a" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4326> "215853" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4768> "212786" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3142> "n0008574" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3136> "2000059" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4782> "26898" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3145> "nm96558" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5882> "M00000364497" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6327> "55720" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6517> "Douglas-Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1728> "mn0000803382" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7195> "201077" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2722> "4468812" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2373> "Douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6351> "41236" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2850> "2080713" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3192> "Douglas+Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6874> "Douglas-Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5404> "douglas_adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1828> "00218511589" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7154> "adams+douglas" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4198> "Acv2pnc5mj2oxjxych7atdfljky" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6972> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7071> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3479> "39a33dc4-5a81-4d67-91d6-1daecdb854e3" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7284> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6620> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4204> "Douglas-Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7506> "2078791" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3341> "21019" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7803> "40761" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3388> "168761" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2087> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7369> "000263040" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6298> "16115" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2889> "9XLD-SZS" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6886> <http://www.wikidata.org/entity/Q7979> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1424> <http://www.wikidata.org/entity/Q22898962> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7902> "119033364" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8179> "ncf10168152" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3348> "202604" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8189> "987007305652505171" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7699> "LNB:Mr+;=Bf" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3984> "douglasadams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8287> "1430" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8125> "3339" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4359> "douglasadams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8408> "DouglasAdams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "hitchhikers:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "tardis:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "ru.tardis:\u0414\u0443\u0433\u043B\u0430\u0441_\u0410\u0434\u0430\u043C\u0441" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "montypython:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "dirkgently:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "disney:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "muppet:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "getfuzzy:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6262> "readyplayerone:Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P4789> "U4994" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2021> "+10"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6868> "1402475181" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8849> "6391909" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8851> "26792807" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5297> "x2e9kt_zKEDI0dPr3sAfM_jyUhA" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8895> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7763> <http://www.wikidata.org/entity/Q73555012> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1889> <http://www.wikidata.org/entity/Q21454969> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P172> <http://www.wikidata.org/entity/Q7994501> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P937> <http://www.wikidata.org/entity/Q84> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P742> "David Agnew" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8385> "23691" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9100> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9196> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9251> "80743" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9307> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1340> <http://www.wikidata.org/entity/Q17122705> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P101> <http://www.wikidata.org/entity/Q3238422> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1813> "Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P166> <http://www.wikidata.org/entity/Q2687578> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P166> <http://www.wikidata.org/entity/Q131295948> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9807> "153440" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9807> "172463" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9743> "107a9B0DKL" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1149> "PR6051.D3352" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9918> "PE00105434" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9995> "157777" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9984> "981058527710806706" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7084> <http://www.wikidata.org/entity/Q8722666> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6173> "3352" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P18> <http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20adams%20portrait.jpg> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7775> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10069> "61960" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8292> "236432" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10266> "97049" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8313> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10291> "82260" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3368> "215957" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10387> "75" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10553> "079822096" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9965> "40231" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10337> "A/adams-douglas" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7502> "Douglas_Adams-YNBW" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1477> "Douglas No\u00EBl Adams"@en .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1559> "Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6329> "9160480" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5008> <http://www.wikidata.org/entity/Q6173448> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11194> "people/douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11345> "douglas-adams-vzq5h5r3" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10302> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11496> "1140563741729620096" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7303> "douglas-adams/214" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11249> "14651562" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9171> "95368" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P140> <http://www.wikidata.org/entity/Q7066> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11686> "981058527710806706" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11683> "duglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5695> "8052" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10832> "E39PBJxhkQGbbdgtx94vJRmrv3" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3204> "231695" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11180> "9861" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11158> "23914" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11182> "124007" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P69> <http://www.wikidata.org/entity/Q4961791> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P69> <http://www.wikidata.org/entity/Q691283> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9802> "114" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9247> "641594" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11120> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12098> "91342" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10227> "vtls002806323" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P11386> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8504> "Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12582> "20110803095349707" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9707> "17011" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12627> "douglas_adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12836> "27238086" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2031> "1974-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3553> "29259153" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12204> "4796" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13049> "119033364" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P989> <http://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia%20-%20Douglas%20Adams%20%28spoken%20by%20AI%20voice%29.mp3> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10608> "agent/gnd_119033364" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P6005> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12871> "0282x" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9964> "119033364" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5562> "adams_douglas_noel" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12153> "579642474" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13427> "people/1102" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13437> "Adams_Duglas" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P973> <https://baike.sogou.com/v367134.htm> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P973> <https://baike.sogou.com/v815123.htm> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13591> "person/311fbf91-af85-45fa-9bb1-6f01ebeb550a" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13591> "person/414e6263-213a-448e-ae18-8efc28d3c663" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12854> "5d776831999c64001ec2e8f5" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5361> "AdamsDouglas1952-2001" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P551> <http://www.wikidata.org/entity/Q350> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P551> <http://www.wikidata.org/entity/Q84> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P551> <http://www.wikidata.org/entity/Q909993> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P551> <http://www.wikidata.org/entity/Q159288> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13951> "540423" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10400> "28" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14178> "jn19990000029" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14225> "981005673806809366" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q105085344> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P5917> "2080713" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13337> "douglasadams.com" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14412> "85617" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P12458> "299487" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14436> "umc.cpc.60n2u5diq8i1qrqgtn4wb5dhk" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14470> "People/Douglas_Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P9322> "p0005148-Adams-Douglas-19522001" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14565> "1000053803" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14566> "PER0125299/PRN0130967" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14583> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14640> "200000000112343" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10757> "3383" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8969> "23527" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14724> "24881742" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P2032> "2001-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13992> "66572" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14750> "DD80-F5D2-4299-0068-D0CA" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7553> "38309" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P3390> "SEK-265067" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P10234> "douglas_adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P434> "e9ed318d-8cc5-4cf8-ab77-505e39ab6ea4" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P14941> "Douglas Adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P8980> "000226750" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P7356> "douglas-adams" .
+<http://www.wikidata.org/entity/Q42> <http://www.wikidata.org/prop/direct/P13151> "douglas-adams" .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en .
+<http://www.wikidata.org/entity/P21> <http://www.w3.org/2000/01/rdf-schema#label> "sex or gender"@en .
+<http://www.wikidata.org/entity/P106> <http://www.w3.org/2000/01/rdf-schema#label> "occupation"@en .
+<http://www.wikidata.org/entity/P800> <http://www.w3.org/2000/01/rdf-schema#label> "notable work"@en .
+<http://www.wikidata.org/entity/P569> <http://www.w3.org/2000/01/rdf-schema#label> "date of birth"@en .
+<http://www.wikidata.org/entity/P19> <http://www.w3.org/2000/01/rdf-schema#label> "place of birth"@en .
+<http://www.wikidata.org/entity/P570> <http://www.w3.org/2000/01/rdf-schema#label> "date of death"@en .
+<http://www.wikidata.org/entity/P1196> <http://www.w3.org/2000/01/rdf-schema#label> "manner of death"@en .
+<http://www.wikidata.org/entity/P509> <http://www.w3.org/2000/01/rdf-schema#label> "cause of death"@en .
+<http://www.wikidata.org/entity/P20> <http://www.w3.org/2000/01/rdf-schema#label> "place of death"@en .
+<http://www.wikidata.org/entity/P119> <http://www.w3.org/2000/01/rdf-schema#label> "place of burial"@en .
+<http://www.wikidata.org/entity/P1442> <http://www.w3.org/2000/01/rdf-schema#label> "image of grave"@en .
+<http://www.wikidata.org/entity/P1015> <http://www.w3.org/2000/01/rdf-schema#label> "BIBSYS ID"@en .
+<http://www.wikidata.org/entity/P735> <http://www.w3.org/2000/01/rdf-schema#label> "given name"@en .
+<http://www.wikidata.org/entity/P734> <http://www.w3.org/2000/01/rdf-schema#label> "family name"@en .
+<http://www.wikidata.org/entity/P27> <http://www.w3.org/2000/01/rdf-schema#label> "country of citizenship"@en .
+<http://www.wikidata.org/entity/P103> <http://www.w3.org/2000/01/rdf-schema#label> "native language"@en .
+<http://www.wikidata.org/entity/P1368> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Latvia ID"@en .
+<http://www.wikidata.org/entity/P244> <http://www.w3.org/2000/01/rdf-schema#label> "Library of Congress Authorities ID"@en .
+<http://www.wikidata.org/entity/P947> <http://www.w3.org/2000/01/rdf-schema#label> "RSL ID (person)"@en .
+<http://www.wikidata.org/entity/P214> <http://www.w3.org/2000/01/rdf-schema#label> "VIAF cluster ID"@en .
+<http://www.wikidata.org/entity/P345> <http://www.w3.org/2000/01/rdf-schema#label> "IMDb ID"@en .
+<http://www.wikidata.org/entity/P373> <http://www.w3.org/2000/01/rdf-schema#label> "Commons category"@en .
+<http://www.wikidata.org/entity/P349> <http://www.w3.org/2000/01/rdf-schema#label> "NDL Authority ID"@en .
+<http://www.wikidata.org/entity/P268> <http://www.w3.org/2000/01/rdf-schema#label> "Biblioth\u00E8que nationale de France ID"@en .
+<http://www.wikidata.org/entity/P227> <http://www.w3.org/2000/01/rdf-schema#label> "GND ID"@en .
+<http://www.wikidata.org/entity/P535> <http://www.w3.org/2000/01/rdf-schema#label> "Find a Grave memorial ID"@en .
+<http://www.wikidata.org/entity/P22> <http://www.w3.org/2000/01/rdf-schema#label> "father"@en .
+<http://www.wikidata.org/entity/P25> <http://www.w3.org/2000/01/rdf-schema#label> "mother"@en .
+<http://www.wikidata.org/entity/P40> <http://www.w3.org/2000/01/rdf-schema#label> "child"@en .
+<http://www.wikidata.org/entity/P906> <http://www.w3.org/2000/01/rdf-schema#label> "SELIBR ID"@en .
+<http://www.wikidata.org/entity/P1006> <http://www.w3.org/2000/01/rdf-schema#label> "Nationale Thesaurus voor Auteursnamen ID"@en .
+<http://www.wikidata.org/entity/P949> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Israel ID (old)"@en .
+<http://www.wikidata.org/entity/P646> <http://www.w3.org/2000/01/rdf-schema#label> "Freebase ID"@en .
+<http://www.wikidata.org/entity/P108> <http://www.w3.org/2000/01/rdf-schema#label> "employer"@en .
+<http://www.wikidata.org/entity/P998> <http://www.w3.org/2000/01/rdf-schema#label> "Curlie ID"@en .
+<http://www.wikidata.org/entity/P1233> <http://www.w3.org/2000/01/rdf-schema#label> "ISFDB author ID"@en .
+<http://www.wikidata.org/entity/P1284> <http://www.w3.org/2000/01/rdf-schema#label> "Munzinger person ID"@en .
+<http://www.wikidata.org/entity/P866> <http://www.w3.org/2000/01/rdf-schema#label> "Perlentaucher ID"@en .
+<http://www.wikidata.org/entity/P1695> <http://www.w3.org/2000/01/rdf-schema#label> "NLP ID"@en .
+<http://www.wikidata.org/entity/P1816> <http://www.w3.org/2000/01/rdf-schema#label> "National Portrait Gallery (London) person ID"@en .
+<http://www.wikidata.org/entity/P1263> <http://www.w3.org/2000/01/rdf-schema#label> "NNDB people ID"@en .
+<http://www.wikidata.org/entity/P271> <http://www.w3.org/2000/01/rdf-schema#label> "NACSIS-CAT author ID"@en .
+<http://www.wikidata.org/entity/P856> <http://www.w3.org/2000/01/rdf-schema#label> "official website"@en .
+<http://www.wikidata.org/entity/P1411> <http://www.w3.org/2000/01/rdf-schema#label> "nominated for"@en .
+<http://www.wikidata.org/entity/P1953> <http://www.w3.org/2000/01/rdf-schema#label> "Discogs artist ID"@en .
+<http://www.wikidata.org/entity/P648> <http://www.w3.org/2000/01/rdf-schema#label> "Open Library ID"@en .
+<http://www.wikidata.org/entity/P1258> <http://www.w3.org/2000/01/rdf-schema#label> "Rotten Tomatoes ID"@en .
+<http://www.wikidata.org/entity/P2191> <http://www.w3.org/2000/01/rdf-schema#label> "Vegetti Catalog of Fantastic Literature NILF ID"@en .
+<http://www.wikidata.org/entity/P1266> <http://www.w3.org/2000/01/rdf-schema#label> "AlloCin\u00E9 person ID"@en .
+<http://www.wikidata.org/entity/P2019> <http://www.w3.org/2000/01/rdf-schema#label> "AllMovie person ID"@en .
+<http://www.wikidata.org/entity/P2188> <http://www.w3.org/2000/01/rdf-schema#label> "BiblioNet author ID"@en .
+<http://www.wikidata.org/entity/P2168> <http://www.w3.org/2000/01/rdf-schema#label> "Swedish Film Database person ID"@en .
+<http://www.wikidata.org/entity/P1315> <http://www.w3.org/2000/01/rdf-schema#label> "NLA Trove people ID"@en .
+<http://www.wikidata.org/entity/P2163> <http://www.w3.org/2000/01/rdf-schema#label> "FAST ID"@en .
+<http://www.wikidata.org/entity/P1417> <http://www.w3.org/2000/01/rdf-schema#label> "Encyclop\u00E6dia Britannica Online ID"@en .
+<http://www.wikidata.org/entity/P2611> <http://www.w3.org/2000/01/rdf-schema#label> "TED speaker ID"@en .
+<http://www.wikidata.org/entity/P2435> <http://www.w3.org/2000/01/rdf-schema#label> "PORT person ID"@en .
+<http://www.wikidata.org/entity/P2604> <http://www.w3.org/2000/01/rdf-schema#label> "Kinopoisk person ID"@en .
+<http://www.wikidata.org/entity/P2387> <http://www.w3.org/2000/01/rdf-schema#label> "Elonet person ID"@en .
+<http://www.wikidata.org/entity/P2626> <http://www.w3.org/2000/01/rdf-schema#label> "Danish National Filmography person ID"@en .
+<http://www.wikidata.org/entity/P2605> <http://www.w3.org/2000/01/rdf-schema#label> "\u010CSFD person ID"@en .
+<http://www.wikidata.org/entity/P2963> <http://www.w3.org/2000/01/rdf-schema#label> "Goodreads author ID"@en .
+<http://www.wikidata.org/entity/P910> <http://www.w3.org/2000/01/rdf-schema#label> "topic's main category"@en .
+<http://www.wikidata.org/entity/P3106> <http://www.w3.org/2000/01/rdf-schema#label> "The Guardian topic ID"@en .
+<http://www.wikidata.org/entity/P1303> <http://www.w3.org/2000/01/rdf-schema#label> "instrument"@en .
+<http://www.wikidata.org/entity/P2469> <http://www.w3.org/2000/01/rdf-schema#label> "Theatricalia person ID"@en .
+<http://www.wikidata.org/entity/P3373> <http://www.w3.org/2000/01/rdf-schema#label> "sibling"@en .
+<http://www.wikidata.org/entity/P3417> <http://www.w3.org/2000/01/rdf-schema#label> "Quora topic ID"@en .
+<http://www.wikidata.org/entity/P3430> <http://www.w3.org/2000/01/rdf-schema#label> "SNAC ARK ID"@en .
+<http://www.wikidata.org/entity/P1617> <http://www.w3.org/2000/01/rdf-schema#label> "BBC Things ID"@en .
+<http://www.wikidata.org/entity/P2048> <http://www.w3.org/2000/01/rdf-schema#label> "height"@en .
+<http://www.wikidata.org/entity/P3222> <http://www.w3.org/2000/01/rdf-schema#label> "NE.se ID"@en .
+<http://www.wikidata.org/entity/P109> <http://www.w3.org/2000/01/rdf-schema#label> "signature"@en .
+<http://www.wikidata.org/entity/P4193> <http://www.w3.org/2000/01/rdf-schema#label> "Familypedia person ID"@en .
+<http://www.wikidata.org/entity/P136> <http://www.w3.org/2000/01/rdf-schema#label> "genre"@en .
+<http://www.wikidata.org/entity/P4431> <http://www.w3.org/2000/01/rdf-schema#label> "Google Doodle"@en .
+<http://www.wikidata.org/entity/P2607> <http://www.w3.org/2000/01/rdf-schema#label> "BookBrainz author ID"@en .
+<http://www.wikidata.org/entity/P1415> <http://www.w3.org/2000/01/rdf-schema#label> "Oxford Dictionary of National Biography ID"@en .
+<http://www.wikidata.org/entity/P2949> <http://www.w3.org/2000/01/rdf-schema#label> "WikiTree person ID"@en .
+<http://www.wikidata.org/entity/P3154> <http://www.w3.org/2000/01/rdf-schema#label> "Runeberg author ID"@en .
+<http://www.wikidata.org/entity/P3630> <http://www.w3.org/2000/01/rdf-schema#label> "Babelio author ID"@en .
+<http://www.wikidata.org/entity/P1280> <http://www.w3.org/2000/01/rdf-schema#label> "CONOR.SI ID"@en .
+<http://www.wikidata.org/entity/P2734> <http://www.w3.org/2000/01/rdf-schema#label> "Unz Review author ID"@en .
+<http://www.wikidata.org/entity/P26> <http://www.w3.org/2000/01/rdf-schema#label> "spouse"@en .
+<http://www.wikidata.org/entity/P5019> <http://www.w3.org/2000/01/rdf-schema#label> "Brockhaus Enzyklop\u00E4die online ID"@en .
+<http://www.wikidata.org/entity/P463> <http://www.w3.org/2000/01/rdf-schema#label> "member of"@en .
+<http://www.wikidata.org/entity/P2600> <http://www.w3.org/2000/01/rdf-schema#label> "Geni profile ID"@en .
+<http://www.wikidata.org/entity/P5337> <http://www.w3.org/2000/01/rdf-schema#label> "Google News topics ID"@en .
+<http://www.wikidata.org/entity/P5357> <http://www.w3.org/2000/01/rdf-schema#label> "Encyclopedia of Science Fiction ID"@en .
+<http://www.wikidata.org/entity/P5365> <http://www.w3.org/2000/01/rdf-schema#label> "Internet Book Database of Fiction writer ID"@en .
+<http://www.wikidata.org/entity/P5408> <http://www.w3.org/2000/01/rdf-schema#label> "Fantastic Fiction author ID"@en .
+<http://www.wikidata.org/entity/P5570> <http://www.w3.org/2000/01/rdf-schema#label> "NooSFere author ID"@en .
+<http://www.wikidata.org/entity/P1580> <http://www.w3.org/2000/01/rdf-schema#label> "University of Barcelona authority ID (former scheme)"@en .
+<http://www.wikidata.org/entity/P5587> <http://www.w3.org/2000/01/rdf-schema#label> "Libris-URI"@en .
+<http://www.wikidata.org/entity/P3365> <http://www.w3.org/2000/01/rdf-schema#label> "Treccani ID"@en .
+<http://www.wikidata.org/entity/P269> <http://www.w3.org/2000/01/rdf-schema#label> "IdRef ID"@en .
+<http://www.wikidata.org/entity/P213> <http://www.w3.org/2000/01/rdf-schema#label> "ISNI"@en .
+<http://www.wikidata.org/entity/P691> <http://www.w3.org/2000/01/rdf-schema#label> "NL CR AUT ID"@en .
+<http://www.wikidata.org/entity/P950> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Spain SpMaBN ID"@en .
+<http://www.wikidata.org/entity/P1670> <http://www.w3.org/2000/01/rdf-schema#label> "Canadiana Authorities ID (former scheme)"@en .
+<http://www.wikidata.org/entity/P409> <http://www.w3.org/2000/01/rdf-schema#label> "Libraries Australia ID"@en .
+<http://www.wikidata.org/entity/P396> <http://www.w3.org/2000/01/rdf-schema#label> "SBN author ID"@en .
+<http://www.wikidata.org/entity/P1207> <http://www.w3.org/2000/01/rdf-schema#label> "NUKAT ID"@en .
+<http://www.wikidata.org/entity/P1005> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Portugal ID"@en .
+<http://www.wikidata.org/entity/P1375> <http://www.w3.org/2000/01/rdf-schema#label> "NSK (obsolete) ID"@en .
+<http://www.wikidata.org/entity/P1412> <http://www.w3.org/2000/01/rdf-schema#label> "languages spoken, written or signed"@en .
+<http://www.wikidata.org/entity/P5247> <http://www.w3.org/2000/01/rdf-schema#label> "Giant Bomb ID (former scheme)"@en .
+<http://www.wikidata.org/entity/P5905> <http://www.w3.org/2000/01/rdf-schema#label> "Comic Vine ID"@en .
+<http://www.wikidata.org/entity/P6839> <http://www.w3.org/2000/01/rdf-schema#label> "TV Tropes ID"@en .
+<http://www.wikidata.org/entity/P4342> <http://www.w3.org/2000/01/rdf-schema#label> "Great Norwegian Encyclopedia ID"@en .
+<http://www.wikidata.org/entity/P4785> <http://www.w3.org/2000/01/rdf-schema#label> "MYmovies name ID (former scheme)"@en .
+<http://www.wikidata.org/entity/P485> <http://www.w3.org/2000/01/rdf-schema#label> "archives at"@en .
+<http://www.wikidata.org/entity/P7029> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Russia ID"@en .
+<http://www.wikidata.org/entity/P5034> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Korea ID"@en .
+<http://www.wikidata.org/entity/P7433> <http://www.w3.org/2000/01/rdf-schema#label> "FantLab author ID"@en .
+<http://www.wikidata.org/entity/P7400> <http://www.w3.org/2000/01/rdf-schema#label> "LibraryThing author ID"@en .
+<http://www.wikidata.org/entity/P7704> <http://www.w3.org/2000/01/rdf-schema#label> "Europeana entity"@en .
+<http://www.wikidata.org/entity/P3762> <http://www.w3.org/2000/01/rdf-schema#label> "openMLOL author ID"@en .
+<http://www.wikidata.org/entity/P3065> <http://www.w3.org/2000/01/rdf-schema#label> "RERO ID (legacy)"@en .
+<http://www.wikidata.org/entity/P3846> <http://www.w3.org/2000/01/rdf-schema#label> "DBC author ID"@en .
+<http://www.wikidata.org/entity/P7293> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Poland MMS ID"@en .
+<http://www.wikidata.org/entity/P7700> <http://www.w3.org/2000/01/rdf-schema#label> "Slovak National Library ID (obsolete)"@en .
+<http://www.wikidata.org/entity/P1890> <http://www.w3.org/2000/01/rdf-schema#label> "CCAB ID"@en .
+<http://www.wikidata.org/entity/P4619> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Brazil ID"@en .
+<http://www.wikidata.org/entity/P6394> <http://www.w3.org/2000/01/rdf-schema#label> "ELNET ID"@en .
+<http://www.wikidata.org/entity/P4839> <http://www.w3.org/2000/01/rdf-schema#label> "Wolfram Language entity code"@en .
+<http://www.wikidata.org/entity/P2581> <http://www.w3.org/2000/01/rdf-schema#label> "BabelNet ID"@en .
+<http://www.wikidata.org/entity/P5284> <http://www.w3.org/2000/01/rdf-schema#label> "Douban movie celebrity ID"@en .
+<http://www.wikidata.org/entity/P4862> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon author ID"@en .
+<http://www.wikidata.org/entity/P7661> <http://www.w3.org/2000/01/rdf-schema#label> "GameFAQs credit ID"@en .
+<http://www.wikidata.org/entity/P3913> <http://www.w3.org/2000/01/rdf-schema#label> "MobyGames person ID"@en .
+<http://www.wikidata.org/entity/P7214> <http://www.w3.org/2000/01/rdf-schema#label> "Allcinema person ID"@en .
+<http://www.wikidata.org/entity/P4666> <http://www.w3.org/2000/01/rdf-schema#label> "CineMagia person ID"@en .
+<http://www.wikidata.org/entity/P7215> <http://www.w3.org/2000/01/rdf-schema#label> "Eiga.com person ID"@en .
+<http://www.wikidata.org/entity/P5233> <http://www.w3.org/2000/01/rdf-schema#label> "Filmow ID"@en .
+<http://www.wikidata.org/entity/P5033> <http://www.w3.org/2000/01/rdf-schema#label> "Filmweb.pl person ID"@en .
+<http://www.wikidata.org/entity/P3305> <http://www.w3.org/2000/01/rdf-schema#label> "KINENOTE person ID"@en .
+<http://www.wikidata.org/entity/P7745> <http://www.w3.org/2000/01/rdf-schema#label> "Movie Walker Press person ID"@en .
+<http://www.wikidata.org/entity/P6464> <http://www.w3.org/2000/01/rdf-schema#label> "Mtime people ID"@en .
+<http://www.wikidata.org/entity/P7300> <http://www.w3.org/2000/01/rdf-schema#label> "MUBI person numeric ID"@en .
+<http://www.wikidata.org/entity/P4657> <http://www.w3.org/2000/01/rdf-schema#label> "The Numbers person ID"@en .
+<http://www.wikidata.org/entity/P5534> <http://www.w3.org/2000/01/rdf-schema#label> "Open Media Database person ID"@en .
+<http://www.wikidata.org/entity/P4985> <http://www.w3.org/2000/01/rdf-schema#label> "TMDB person ID"@en .
+<http://www.wikidata.org/entity/P3845> <http://www.w3.org/2000/01/rdf-schema#label> "TV Guide person ID"@en .
+<http://www.wikidata.org/entity/P2638> <http://www.w3.org/2000/01/rdf-schema#label> "TV.com ID (archived)"@en .
+<http://www.wikidata.org/entity/P1712> <http://www.w3.org/2000/01/rdf-schema#label> "Metacritic ID"@en .
+<http://www.wikidata.org/entity/P6119> <http://www.w3.org/2000/01/rdf-schema#label> "Letterboxd actor ID"@en .
+<http://www.wikidata.org/entity/P5340> <http://www.w3.org/2000/01/rdf-schema#label> "American Film Institute person ID"@en .
+<http://www.wikidata.org/entity/P4438> <http://www.w3.org/2000/01/rdf-schema#label> "BFI Films, TV and people ID (archived)"@en .
+<http://www.wikidata.org/entity/P4326> <http://www.w3.org/2000/01/rdf-schema#label> "BFI person or organization ID"@en .
+<http://www.wikidata.org/entity/P4768> <http://www.w3.org/2000/01/rdf-schema#label> "cinematografo.it name or company ID"@en .
+<http://www.wikidata.org/entity/P3142> <http://www.w3.org/2000/01/rdf-schema#label> "EDb person ID"@en .
+<http://www.wikidata.org/entity/P3136> <http://www.w3.org/2000/01/rdf-schema#label> "elCinema person ID"@en .
+<http://www.wikidata.org/entity/P4782> <http://www.w3.org/2000/01/rdf-schema#label> "Movieplayer person ID"@en .
+<http://www.wikidata.org/entity/P3145> <http://www.w3.org/2000/01/rdf-schema#label> "Sratim ID"@en .
+<http://www.wikidata.org/entity/P5882> <http://www.w3.org/2000/01/rdf-schema#label> "Muziekweb performer ID"@en .
+<http://www.wikidata.org/entity/P6327> <http://www.w3.org/2000/01/rdf-schema#label> "Goodreads character ID"@en .
+<http://www.wikidata.org/entity/P6517> <http://www.w3.org/2000/01/rdf-schema#label> "WhoSampled artist ID"@en .
+<http://www.wikidata.org/entity/P1728> <http://www.w3.org/2000/01/rdf-schema#label> "AllMusic artist ID"@en .
+<http://www.wikidata.org/entity/P7195> <http://www.w3.org/2000/01/rdf-schema#label> "Bandsintown artist ID"@en .
+<http://www.wikidata.org/entity/P2722> <http://www.w3.org/2000/01/rdf-schema#label> "Deezer artist ID"@en .
+<http://www.wikidata.org/entity/P2373> <http://www.w3.org/2000/01/rdf-schema#label> "Genius artist ID"@en .
+<http://www.wikidata.org/entity/P6351> <http://www.w3.org/2000/01/rdf-schema#label> "Genius artist numeric ID"@en .
+<http://www.wikidata.org/entity/P2850> <http://www.w3.org/2000/01/rdf-schema#label> "Apple Music artist ID"@en .
+<http://www.wikidata.org/entity/P3192> <http://www.w3.org/2000/01/rdf-schema#label> "Last.fm ID"@en .
+<http://www.wikidata.org/entity/P6874> <http://www.w3.org/2000/01/rdf-schema#label> "Musixmatch artist ID"@en .
+<http://www.wikidata.org/entity/P5404> <http://www.w3.org/2000/01/rdf-schema#label> "Rate Your Music artist ID"@en .
+<http://www.wikidata.org/entity/P1828> <http://www.w3.org/2000/01/rdf-schema#label> "IPI name number"@en .
+<http://www.wikidata.org/entity/P7154> <http://www.w3.org/2000/01/rdf-schema#label> "Empik author ID"@en .
+<http://www.wikidata.org/entity/P4198> <http://www.w3.org/2000/01/rdf-schema#label> "Google Play Music artist ID (former scheme)"@en .
+<http://www.wikidata.org/entity/P6972> <http://www.w3.org/2000/01/rdf-schema#label> "Napster artist ID"@en .
+<http://www.wikidata.org/entity/P7071> <http://www.w3.org/2000/01/rdf-schema#label> "Qobuz artist ID"@en .
+<http://www.wikidata.org/entity/P3479> <http://www.w3.org/2000/01/rdf-schema#label> "Omni topic ID"@en .
+<http://www.wikidata.org/entity/P7284> <http://www.w3.org/2000/01/rdf-schema#label> "The Independent topic ID"@en .
+<http://www.wikidata.org/entity/P6620> <http://www.w3.org/2000/01/rdf-schema#label> "L'Express person ID"@en .
+<http://www.wikidata.org/entity/P4204> <http://www.w3.org/2000/01/rdf-schema#label> "The Times of India topic ID"@en .
+<http://www.wikidata.org/entity/P7506> <http://www.w3.org/2000/01/rdf-schema#label> "Naver Encyclopedia ID (pre-August 2026)"@en .
+<http://www.wikidata.org/entity/P3341> <http://www.w3.org/2000/01/rdf-schema#label> "Kvikmyndir person ID"@en .
+<http://www.wikidata.org/entity/P7803> <http://www.w3.org/2000/01/rdf-schema#label> "Decine21 person ID"@en .
+<http://www.wikidata.org/entity/P3388> <http://www.w3.org/2000/01/rdf-schema#label> "LittleSis people ID"@en .
+<http://www.wikidata.org/entity/P2087> <http://www.w3.org/2000/01/rdf-schema#label> "Crunchbase person ID"@en .
+<http://www.wikidata.org/entity/P7369> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Chile ID"@en .
+<http://www.wikidata.org/entity/P6298> <http://www.w3.org/2000/01/rdf-schema#label> "bgm.tv person ID"@en .
+<http://www.wikidata.org/entity/P2889> <http://www.w3.org/2000/01/rdf-schema#label> "FamilySearch person ID"@en .
+<http://www.wikidata.org/entity/P6886> <http://www.w3.org/2000/01/rdf-schema#label> "writing language"@en .
+<http://www.wikidata.org/entity/P1424> <http://www.w3.org/2000/01/rdf-schema#label> "topic has template"@en .
+<http://www.wikidata.org/entity/P7902> <http://www.w3.org/2000/01/rdf-schema#label> "Deutsche Biographie (GND) ID"@en .
+<http://www.wikidata.org/entity/P8179> <http://www.w3.org/2000/01/rdf-schema#label> "Canadiana Name Authority ID"@en .
+<http://www.wikidata.org/entity/P3348> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Greece ID"@en .
+<http://www.wikidata.org/entity/P8189> <http://www.w3.org/2000/01/rdf-schema#label> "J9U entity ID"@en .
+<http://www.wikidata.org/entity/P7699> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Lithuania ID"@en .
+<http://www.wikidata.org/entity/P3984> <http://www.w3.org/2000/01/rdf-schema#label> "subreddit"@en .
+<http://www.wikidata.org/entity/P8287> <http://www.w3.org/2000/01/rdf-schema#label> "Worlds Without End author ID"@en .
+<http://www.wikidata.org/entity/P8125> <http://www.w3.org/2000/01/rdf-schema#label> "Fandango person ID"@en .
+<http://www.wikidata.org/entity/P4359> <http://www.w3.org/2000/01/rdf-schema#label> "gravsted.dk ID"@en .
+<http://www.wikidata.org/entity/P8408> <http://www.w3.org/2000/01/rdf-schema#label> "KBpedia ID"@en .
+<http://www.wikidata.org/entity/P6262> <http://www.w3.org/2000/01/rdf-schema#label> "Fandom article ID"@en .
+<http://www.wikidata.org/entity/P4789> <http://www.w3.org/2000/01/rdf-schema#label> "Who's Who UK ID"@en .
+<http://www.wikidata.org/entity/P2021> <http://www.w3.org/2000/01/rdf-schema#label> "Erd\u0151s number"@en .
+<http://www.wikidata.org/entity/P6868> <http://www.w3.org/2000/01/rdf-schema#label> "Hoopla artist ID"@en .
+<http://www.wikidata.org/entity/P8849> <http://www.w3.org/2000/01/rdf-schema#label> "CONOR.BG ID"@en .
+<http://www.wikidata.org/entity/P8851> <http://www.w3.org/2000/01/rdf-schema#label> "CONOR.SR ID"@en .
+<http://www.wikidata.org/entity/P5297> <http://www.w3.org/2000/01/rdf-schema#label> "Companies House officer ID"@en .
+<http://www.wikidata.org/entity/P8895> <http://www.w3.org/2000/01/rdf-schema#label> "All the Tropes article ID"@en .
+<http://www.wikidata.org/entity/P7763> <http://www.w3.org/2000/01/rdf-schema#label> "copyright status as a creator"@en .
+<http://www.wikidata.org/entity/P1889> <http://www.w3.org/2000/01/rdf-schema#label> "different from"@en .
+<http://www.wikidata.org/entity/P172> <http://www.w3.org/2000/01/rdf-schema#label> "ethnic group"@en .
+<http://www.wikidata.org/entity/P937> <http://www.w3.org/2000/01/rdf-schema#label> "work location"@en .
+<http://www.wikidata.org/entity/P742> <http://www.w3.org/2000/01/rdf-schema#label> "pseudonym"@en .
+<http://www.wikidata.org/entity/P8385> <http://www.w3.org/2000/01/rdf-schema#label> "IDU person ID"@en .
+<http://www.wikidata.org/entity/P9100> <http://www.w3.org/2000/01/rdf-schema#label> "GitHub topic"@en .
+<http://www.wikidata.org/entity/P9196> <http://www.w3.org/2000/01/rdf-schema#label> "BookBub author ID"@en .
+<http://www.wikidata.org/entity/P9251> <http://www.w3.org/2000/01/rdf-schema#label> "Cyprus University of Technology ID"@en .
+<http://www.wikidata.org/entity/P9307> <http://www.w3.org/2000/01/rdf-schema#label> "Fancyclopedia 3 ID"@en .
+<http://www.wikidata.org/entity/P1340> <http://www.w3.org/2000/01/rdf-schema#label> "eye color"@en .
+<http://www.wikidata.org/entity/P101> <http://www.w3.org/2000/01/rdf-schema#label> "field of work"@en .
+<http://www.wikidata.org/entity/P1813> <http://www.w3.org/2000/01/rdf-schema#label> "short name"@en .
+<http://www.wikidata.org/entity/P166> <http://www.w3.org/2000/01/rdf-schema#label> "award received"@en .
+<http://www.wikidata.org/entity/P9807> <http://www.w3.org/2000/01/rdf-schema#label> "SNK ID"@en .
+<http://www.wikidata.org/entity/P9743> <http://www.w3.org/2000/01/rdf-schema#label> "Podchaser creator ID"@en .
+<http://www.wikidata.org/entity/P1149> <http://www.w3.org/2000/01/rdf-schema#label> "Library of Congress Classification"@en .
+<http://www.wikidata.org/entity/P9918> <http://www.w3.org/2000/01/rdf-schema#label> "Kall\u00EDas ID"@en .
+<http://www.wikidata.org/entity/P9995> <http://www.w3.org/2000/01/rdf-schema#label> "MYmovies person ID"@en .
+<http://www.wikidata.org/entity/P9984> <http://www.w3.org/2000/01/rdf-schema#label> "CANTIC ID"@en .
+<http://www.wikidata.org/entity/P7084> <http://www.w3.org/2000/01/rdf-schema#label> "related category"@en .
+<http://www.wikidata.org/entity/P6173> <http://www.w3.org/2000/01/rdf-schema#label> "Bitraga author ID"@en .
+<http://www.wikidata.org/entity/P18> <http://www.w3.org/2000/01/rdf-schema#label> "image"@en .
+<http://www.wikidata.org/entity/P7775> <http://www.w3.org/2000/01/rdf-schema#label> "RationalWiki ID"@en .
+<http://www.wikidata.org/entity/P10069> <http://www.w3.org/2000/01/rdf-schema#label> "Tabakalera ID"@en .
+<http://www.wikidata.org/entity/P8292> <http://www.w3.org/2000/01/rdf-schema#label> "AusStage person ID"@en .
+<http://www.wikidata.org/entity/P10266> <http://www.w3.org/2000/01/rdf-schema#label> "AdoroCinema person ID"@en .
+<http://www.wikidata.org/entity/P8313> <http://www.w3.org/2000/01/rdf-schema#label> "Lex ID"@en .
+<http://www.wikidata.org/entity/P10291> <http://www.w3.org/2000/01/rdf-schema#label> "Wikisimpsons article ID"@en .
+<http://www.wikidata.org/entity/P3368> <http://www.w3.org/2000/01/rdf-schema#label> "Prabook ID"@en .
+<http://www.wikidata.org/entity/P10387> <http://www.w3.org/2000/01/rdf-schema#label> "Databazeknih.cz author ID"@en .
+<http://www.wikidata.org/entity/P10553> <http://www.w3.org/2000/01/rdf-schema#label> "IxTheo authority ID"@en .
+<http://www.wikidata.org/entity/P9965> <http://www.w3.org/2000/01/rdf-schema#label> "Musik-Sammler.de artist ID"@en .
+<http://www.wikidata.org/entity/P10337> <http://www.w3.org/2000/01/rdf-schema#label> "doollee.com playwright ID"@en .
+<http://www.wikidata.org/entity/P7502> <http://www.w3.org/2000/01/rdf-schema#label> "Golden ID (archived)"@en .
+<http://www.wikidata.org/entity/P1477> <http://www.w3.org/2000/01/rdf-schema#label> "birth name"@en .
+<http://www.wikidata.org/entity/P1559> <http://www.w3.org/2000/01/rdf-schema#label> "name in native language"@en .
+<http://www.wikidata.org/entity/P6329> <http://www.w3.org/2000/01/rdf-schema#label> "Share-VDE 1.0 author ID"@en .
+<http://www.wikidata.org/entity/P5008> <http://www.w3.org/2000/01/rdf-schema#label> "on focus list of Wikimedia project"@en .
+<http://www.wikidata.org/entity/P11194> <http://www.w3.org/2000/01/rdf-schema#label> "Famous Birthdays ID"@en .
+<http://www.wikidata.org/entity/P11345> <http://www.w3.org/2000/01/rdf-schema#label> "Cinematografo.it name or company ID (new)"@en .
+<http://www.wikidata.org/entity/P10302> <http://www.w3.org/2000/01/rdf-schema#label> "Film.ru person ID"@en .
+<http://www.wikidata.org/entity/P11496> <http://www.w3.org/2000/01/rdf-schema#label> "CiNii Research ID"@en .
+<http://www.wikidata.org/entity/P7303> <http://www.w3.org/2000/01/rdf-schema#label> "Grammy Awards artist ID"@en .
+<http://www.wikidata.org/entity/P11249> <http://www.w3.org/2000/01/rdf-schema#label> "KBR person ID"@en .
+<http://www.wikidata.org/entity/P9171> <http://www.w3.org/2000/01/rdf-schema#label> "RILM ID"@en .
+<http://www.wikidata.org/entity/P140> <http://www.w3.org/2000/01/rdf-schema#label> "religion or worldview"@en .
+<http://www.wikidata.org/entity/P11686> <http://www.w3.org/2000/01/rdf-schema#label> "University of Barcelona authority ID"@en .
+<http://www.wikidata.org/entity/P11683> <http://www.w3.org/2000/01/rdf-schema#label> "Ivi person ID"@en .
+<http://www.wikidata.org/entity/P5695> <http://www.w3.org/2000/01/rdf-schema#label> "Bibliopoche author ID"@en .
+<http://www.wikidata.org/entity/P10832> <http://www.w3.org/2000/01/rdf-schema#label> "WorldCat Entities ID"@en .
+<http://www.wikidata.org/entity/P3204> <http://www.w3.org/2000/01/rdf-schema#label> "Cin\u00E9-Ressources person ID"@en .
+<http://www.wikidata.org/entity/P11180> <http://www.w3.org/2000/01/rdf-schema#label> "Central Library of Volos authority ID"@en .
+<http://www.wikidata.org/entity/P11158> <http://www.w3.org/2000/01/rdf-schema#label> "Dimitri and Aliki Perrotis Central Library ID"@en .
+<http://www.wikidata.org/entity/P11182> <http://www.w3.org/2000/01/rdf-schema#label> "UOM ID"@en .
+<http://www.wikidata.org/entity/P69> <http://www.w3.org/2000/01/rdf-schema#label> "educated at"@en .
+<http://www.wikidata.org/entity/P9802> <http://www.w3.org/2000/01/rdf-schema#label> "Penguin Random House author ID"@en .
+<http://www.wikidata.org/entity/P9247> <http://www.w3.org/2000/01/rdf-schema#label> "Pontifical University of Salamanca ID"@en .
+<http://www.wikidata.org/entity/P11120> <http://www.w3.org/2000/01/rdf-schema#label> "Rai Teche person ID"@en .
+<http://www.wikidata.org/entity/P12098> <http://www.w3.org/2000/01/rdf-schema#label> "Kinobox person ID"@en .
+<http://www.wikidata.org/entity/P10227> <http://www.w3.org/2000/01/rdf-schema#label> "National Library of Ireland ID"@en .
+<http://www.wikidata.org/entity/P11386> <http://www.w3.org/2000/01/rdf-schema#label> "Listal ID"@en .
+<http://www.wikidata.org/entity/P8504> <http://www.w3.org/2000/01/rdf-schema#label> "Science Fiction Awards Database author ID"@en .
+<http://www.wikidata.org/entity/P12582> <http://www.w3.org/2000/01/rdf-schema#label> "Oxford Reference overview ID"@en .
+<http://www.wikidata.org/entity/P9707> <http://www.w3.org/2000/01/rdf-schema#label> "GCD creator ID"@en .
+<http://www.wikidata.org/entity/P12627> <http://www.w3.org/2000/01/rdf-schema#label> "British Comedy Guide person ID"@en .
+<http://www.wikidata.org/entity/P12836> <http://www.w3.org/2000/01/rdf-schema#label> "Douban personage ID"@en .
+<http://www.wikidata.org/entity/P2031> <http://www.w3.org/2000/01/rdf-schema#label> "start of work period"@en .
+<http://www.wikidata.org/entity/P3553> <http://www.w3.org/2000/01/rdf-schema#label> "Zhihu topic ID"@en .
+<http://www.wikidata.org/entity/P12204> <http://www.w3.org/2000/01/rdf-schema#label> "ELMCIP ID"@en .
+<http://www.wikidata.org/entity/P13049> <http://www.w3.org/2000/01/rdf-schema#label> "DDB person (GND) ID"@en .
+<http://www.wikidata.org/entity/P989> <http://www.w3.org/2000/01/rdf-schema#label> "spoken text audio"@en .
+<http://www.wikidata.org/entity/P10608> <http://www.w3.org/2000/01/rdf-schema#label> "FID performing arts ID"@en .
+<http://www.wikidata.org/entity/P6005> <http://www.w3.org/2000/01/rdf-schema#label> "Muck Rack journalist ID"@en .
+<http://www.wikidata.org/entity/P12871> <http://www.w3.org/2000/01/rdf-schema#label> "Google Play author ID"@en .
+<http://www.wikidata.org/entity/P9964> <http://www.w3.org/2000/01/rdf-schema#label> "Kalliope-Verbund (GND) ID"@en .
+<http://www.wikidata.org/entity/P5562> <http://www.w3.org/2000/01/rdf-schema#label> "Tebeosfera ID"@en .
+<http://www.wikidata.org/entity/P12153> <http://www.w3.org/2000/01/rdf-schema#label> "FilmAffinity person or company ID"@en .
+<http://www.wikidata.org/entity/P13427> <http://www.w3.org/2000/01/rdf-schema#label> "ArchivesSpace agent ID"@en .
+<http://www.wikidata.org/entity/P13437> <http://www.w3.org/2000/01/rdf-schema#label> "Chtyvo author ID"@en .
+<http://www.wikidata.org/entity/P973> <http://www.w3.org/2000/01/rdf-schema#label> "described at URL"@en .
+<http://www.wikidata.org/entity/P13591> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EYale LUX ID"@en .
+<http://www.wikidata.org/entity/P12854> <http://www.w3.org/2000/01/rdf-schema#label> "Plex person key"@en .
+<http://www.wikidata.org/entity/P5361> <http://www.w3.org/2000/01/rdf-schema#label> "BNB person ID (OBSOLETE)"@en .
+<http://www.wikidata.org/entity/P551> <http://www.w3.org/2000/01/rdf-schema#label> "residence"@en .
+<http://www.wikidata.org/entity/P13951> <http://www.w3.org/2000/01/rdf-schema#label> "National Virtual Library of India ID"@en .
+<http://www.wikidata.org/entity/P10400> <http://www.w3.org/2000/01/rdf-schema#label> "CBDB.cz author ID"@en .
+<http://www.wikidata.org/entity/P14178> <http://www.w3.org/2000/01/rdf-schema#label> "Ob\u00E1lky knih ID"@en .
+<http://www.wikidata.org/entity/P14225> <http://www.w3.org/2000/01/rdf-schema#label> "NSK ID"@en .
+<http://www.wikidata.org/entity/P1343> <http://www.w3.org/2000/01/rdf-schema#label> "described by source"@en .
+<http://www.wikidata.org/entity/P5917> <http://www.w3.org/2000/01/rdf-schema#label> "Shazam artist ID"@en .
+<http://www.wikidata.org/entity/P13337> <http://www.w3.org/2000/01/rdf-schema#label> "domain name"@en .
+<http://www.wikidata.org/entity/P14412> <http://www.w3.org/2000/01/rdf-schema#label> "SensCritique person or company ID"@en .
+<http://www.wikidata.org/entity/P12458> <http://www.w3.org/2000/01/rdf-schema#label> "Parsifal cluster ID"@en .
+<http://www.wikidata.org/entity/P14436> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EApple TV person ID"@en .
+<http://www.wikidata.org/entity/P14470> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EGiant Bomb Wiki ID"@en .
+<http://www.wikidata.org/entity/P9322> <http://www.w3.org/2000/01/rdf-schema#label> "SVKKL authority ID"@en .
+<http://www.wikidata.org/entity/P14565> <http://www.w3.org/2000/01/rdf-schema#label> "Web The Television person ID"@en .
+<http://www.wikidata.org/entity/P14566> <http://www.w3.org/2000/01/rdf-schema#label> "U-NEXT person ID"@en .
+<http://www.wikidata.org/entity/P14583> <http://www.w3.org/2000/01/rdf-schema#label> "Letterboxd writer ID"@en .
+<http://www.wikidata.org/entity/P14640> <http://www.w3.org/2000/01/rdf-schema#label> "Rakuten Books author ID"@en .
+<http://www.wikidata.org/entity/P10757> <http://www.w3.org/2000/01/rdf-schema#label> "Personality Database profile ID"@en .
+<http://www.wikidata.org/entity/P8969> <http://www.w3.org/2000/01/rdf-schema#label> "CINE21 person ID"@en .
+<http://www.wikidata.org/entity/P14724> <http://www.w3.org/2000/01/rdf-schema#label> "Garance item ID"@en .
+<http://www.wikidata.org/entity/P2032> <http://www.w3.org/2000/01/rdf-schema#label> "end of work period"@en .
+<http://www.wikidata.org/entity/P13992> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EBlu-ray.com ID"@en .
+<http://www.wikidata.org/entity/P14750> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EHAND ID"@en .
+<http://www.wikidata.org/entity/P7553> <http://www.w3.org/2000/01/rdf-schema#label> "Sinemalar person ID"@en .
+<http://www.wikidata.org/entity/P3390> <http://www.w3.org/2000/01/rdf-schema#label> "NLB authority ID (Belarus)"@en .
+<http://www.wikidata.org/entity/P10234> <http://www.w3.org/2000/01/rdf-schema#label> "Der Spiegel topic ID"@en .
+<http://www.wikidata.org/entity/P434> <http://www.w3.org/2000/01/rdf-schema#label> "MusicBrainz artist ID"@en .
+<http://www.wikidata.org/entity/P14941> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EIFWiki article"@en .
+<http://www.wikidata.org/entity/P8980> <http://www.w3.org/2000/01/rdf-schema#label> "KANTO ID"@en .
+<http://www.wikidata.org/entity/P7356> <http://www.w3.org/2000/01/rdf-schema#label> "DC Books author ID"@en .
+<http://www.wikidata.org/entity/P13151> <http://www.w3.org/2000/01/rdf-schema#label> "Gallimard author ID"@en .
+<http://www.wikidata.org/entity/Q5> <http://www.w3.org/2000/01/rdf-schema#label> "human"@en .
+<http://www.wikidata.org/entity/Q6581097> <http://www.w3.org/2000/01/rdf-schema#label> "male"@en .
+<http://www.wikidata.org/entity/Q214917> <http://www.w3.org/2000/01/rdf-schema#label> "playwright"@en .
+<http://www.wikidata.org/entity/Q28389> <http://www.w3.org/2000/01/rdf-schema#label> "screenwriter"@en .
+<http://www.wikidata.org/entity/Q6625963> <http://www.w3.org/2000/01/rdf-schema#label> "novelist"@en .
+<http://www.wikidata.org/entity/Q4853732> <http://www.w3.org/2000/01/rdf-schema#label> "children's writer"@en .
+<http://www.wikidata.org/entity/Q18844224> <http://www.w3.org/2000/01/rdf-schema#label> "science fiction writer"@en .
+<http://www.wikidata.org/entity/Q245068> <http://www.w3.org/2000/01/rdf-schema#label> "comedian"@en .
+<http://www.wikidata.org/entity/Q36180> <http://www.w3.org/2000/01/rdf-schema#label> "writer"@en .
+<http://www.wikidata.org/entity/Q639669> <http://www.w3.org/2000/01/rdf-schema#label> "musician"@en .
+<http://www.wikidata.org/entity/Q25169> <http://www.w3.org/2000/01/rdf-schema#label> "The Hitchhiker's Guide to the Galaxy"@en .
+<http://www.wikidata.org/entity/Q20736364> <http://www.w3.org/2000/01/rdf-schema#label> "Dirk Gently series"@en .
+<http://www.wikidata.org/entity/Q7758404> <http://www.w3.org/2000/01/rdf-schema#label> "The Private Life of Genghis Khan"@en .
+<http://www.wikidata.org/entity/Q350> <http://www.w3.org/2000/01/rdf-schema#label> "Cambridge"@en .
+<http://www.wikidata.org/entity/Q3739104> <http://www.w3.org/2000/01/rdf-schema#label> "natural causes"@en .
+<http://www.wikidata.org/entity/Q12152> <http://www.w3.org/2000/01/rdf-schema#label> "myocardial infarction"@en .
+<http://www.wikidata.org/entity/Q159288> <http://www.w3.org/2000/01/rdf-schema#label> "Santa Barbara"@en .
+<http://www.wikidata.org/entity/Q533697> <http://www.w3.org/2000/01/rdf-schema#label> "Highgate Cemetery"@en .
+<http://www.wikidata.org/entity/Q463035> <http://www.w3.org/2000/01/rdf-schema#label> "Douglas"@en .
+<http://www.wikidata.org/entity/Q351735> <http://www.w3.org/2000/01/rdf-schema#label> "Adams"@en .
+<http://www.wikidata.org/entity/Q145> <http://www.w3.org/2000/01/rdf-schema#label> "United Kingdom"@en .
+<http://www.wikidata.org/entity/Q1860> <http://www.w3.org/2000/01/rdf-schema#label> "English"@en .
+<http://www.wikidata.org/entity/Q14623678> <http://www.w3.org/2000/01/rdf-schema#label> "Janet Adams"@en .
+<http://www.wikidata.org/entity/Q14623683> <http://www.w3.org/2000/01/rdf-schema#label> "Polly Adams"@en .
+<http://www.wikidata.org/entity/Q9531> <http://www.w3.org/2000/01/rdf-schema#label> "BBC"@en .
+<http://www.wikidata.org/entity/Q3520623> <http://www.w3.org/2000/01/rdf-schema#label> "The Digital Village"@en .
+<http://www.wikidata.org/entity/Q3414212> <http://www.w3.org/2000/01/rdf-schema#label> "Hugo Award for Best Dramatic Presentation"@en .
+<http://www.wikidata.org/entity/Q2576795> <http://www.w3.org/2000/01/rdf-schema#label> "Locus Award for Best Science Fiction Novel"@en .
+<http://www.wikidata.org/entity/Q8935487> <http://www.w3.org/2000/01/rdf-schema#label> "Category:Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q6607> <http://www.w3.org/2000/01/rdf-schema#label> "guitar"@en .
+<http://www.wikidata.org/entity/Q14623673> <http://www.w3.org/2000/01/rdf-schema#label> "Susan Adams"@en .
+<http://www.wikidata.org/entity/Q24925> <http://www.w3.org/2000/01/rdf-schema#label> "science fiction"@en .
+<http://www.wikidata.org/entity/Q40831> <http://www.w3.org/2000/01/rdf-schema#label> "comedy"@en .
+<http://www.wikidata.org/entity/Q128758> <http://www.w3.org/2000/01/rdf-schema#label> "satire"@en .
+<http://www.wikidata.org/entity/Q14623681> <http://www.w3.org/2000/01/rdf-schema#label> "Jane Belson"@en .
+<http://www.wikidata.org/entity/Q857679> <http://www.w3.org/2000/01/rdf-schema#label> "Footlights"@en .
+<http://www.wikidata.org/entity/Q5610831> <http://www.w3.org/2000/01/rdf-schema#label> "Groucho Club"@en .
+<http://www.wikidata.org/entity/Q67074906> <http://www.w3.org/2000/01/rdf-schema#label> "St John's College Library"@en .
+<http://www.wikidata.org/entity/Q7979> <http://www.w3.org/2000/01/rdf-schema#label> "British English"@en .
+<http://www.wikidata.org/entity/Q22898962> <http://www.w3.org/2000/01/rdf-schema#label> "Template:Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q73555012> <http://www.w3.org/2000/01/rdf-schema#label> "works protected by copyrights"@en .
+<http://www.wikidata.org/entity/Q7994501> <http://www.w3.org/2000/01/rdf-schema#label> "White British"@en .
+<http://www.wikidata.org/entity/Q84> <http://www.w3.org/2000/01/rdf-schema#label> "London"@en .
+<http://www.wikidata.org/entity/Q17122705> <http://www.w3.org/2000/01/rdf-schema#label> "brown"@en .
+<http://www.wikidata.org/entity/Q3238422> <http://www.w3.org/2000/01/rdf-schema#label> "science fiction literature"@en .
+<http://www.wikidata.org/entity/Q2687578> <http://www.w3.org/2000/01/rdf-schema#label> "Inkpot Award"@en .
+<http://www.wikidata.org/entity/Q131295948> <http://www.w3.org/2000/01/rdf-schema#label> "Ditmar Award for Best International Fiction"@en .
+<http://www.wikidata.org/entity/Q8722666> <http://www.w3.org/2000/01/rdf-schema#label> "Category:Films with screenplays by Douglas Adams"@en .
+<http://www.wikidata.org/entity/Q6173448> <http://www.w3.org/2000/01/rdf-schema#label> "Wikipedia:Vital articles/Level/4"@en .
+<http://www.wikidata.org/entity/Q7066> <http://www.w3.org/2000/01/rdf-schema#label> "atheism"@en .
+<http://www.wikidata.org/entity/Q4961791> <http://www.w3.org/2000/01/rdf-schema#label> "Brentwood School"@en .
+<http://www.wikidata.org/entity/Q691283> <http://www.w3.org/2000/01/rdf-schema#label> "St John's College"@en .
+<http://www.wikidata.org/entity/Q909993> <http://www.w3.org/2000/01/rdf-schema#label> "Brentwood"@en .
+<http://www.wikidata.org/entity/Q105085344> <http://www.w3.org/2000/01/rdf-schema#label> "Historical Dictionary of Science Fiction"@en .

@@ -173,7 +173,7 @@ pivot_wide <- function(
         pivot_entity_metadata(
           x, root, metadata[[field]], language, separator
         )
-      }, character(1))
+      }, character(1), USE.NAMES = FALSE)
 
       labels[column] <- paste(language, field)
       concepts[column] <- metadata[[field]]
@@ -208,7 +208,7 @@ pivot_wide <- function(
       }
 
       collapse(display)
-    }, character(1))
+    }, character(1), USE.NAMES = FALSE)
   }
 
   result <- tibble::as_tibble(columns)

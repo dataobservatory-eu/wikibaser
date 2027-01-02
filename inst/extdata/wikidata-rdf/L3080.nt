@@ -1,0 +1,37 @@
+<http://www.wikidata.org/entity/L3080> <http://www.w3.org/2000/01/rdf-schema#label> "human"@en .
+<http://www.wikidata.org/entity/P6571> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6571> .
+<http://www.wikidata.org/entity/P5402> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5402> .
+<http://www.wikidata.org/entity/P12573> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12573> .
+<http://www.wikidata.org/entity/P12448> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12448> .
+<http://www.wikidata.org/entity/P5275> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5275> .
+<http://www.wikidata.org/entity/P13258> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P13258> .
+<http://www.wikidata.org/entity/P12056> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12056> .
+<http://www.wikidata.org/entity/P12510> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P12510> .
+<http://www.wikidata.org/entity/P1343> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1343> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P6571> <http://www.wikidata.org/entity/L6364> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P6571> <http://www.wikidata.org/entity/L3342> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P6571> <http://www.wikidata.org/entity/L5357> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P6571> <http://www.wikidata.org/entity/L14976> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P5402> <http://www.wikidata.org/entity/L58772> .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P12573> "5027" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P12448> "ID_00030434" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P5275> "89262" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P13258> "8077271" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P12056> "human" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P12510> "7725146004" .
+<http://www.wikidata.org/entity/L3080> <http://www.wikidata.org/prop/direct/P1343> <http://www.wikidata.org/entity/Q141528168> .
+<http://www.wikidata.org/entity/P6571> <http://www.w3.org/2000/01/rdf-schema#label> "collective noun for animals"@en .
+<http://www.wikidata.org/entity/P5402> <http://www.w3.org/2000/01/rdf-schema#label> "homograph lexeme"@en .
+<http://www.wikidata.org/entity/P12573> <http://www.w3.org/2000/01/rdf-schema#label> "Lisaan Masry Egyptian Arabic Dictionary ID"@en .
+<http://www.wikidata.org/entity/P12448> <http://www.w3.org/2000/01/rdf-schema#label> "Dictionary of American Regional English ID"@en .
+<http://www.wikidata.org/entity/P5275> <http://www.w3.org/2000/01/rdf-schema#label> "Oxford English Dictionary entry ID (pre-July 2023)"@en .
+<http://www.wikidata.org/entity/P13258> <http://www.w3.org/2000/01/rdf-schema#label> "Presisov ve\u010Djezi\u010Dni slovar ID"@en .
+<http://www.wikidata.org/entity/P12056> <http://www.w3.org/2000/01/rdf-schema#label> "Online Etymology Dictionary ID"@en .
+<http://www.wikidata.org/entity/P12510> <http://www.w3.org/2000/01/rdf-schema#label> "Oxford English Dictionary object ID (post-July 2023)"@en .
+<http://www.wikidata.org/entity/P1343> <http://www.w3.org/2000/01/rdf-schema#label> "described by source"@en .
+<http://www.wikidata.org/entity/L6364> <http://www.w3.org/2000/01/rdf-schema#label> "crowd"@en .
+<http://www.wikidata.org/entity/L3342> <http://www.w3.org/2000/01/rdf-schema#label> "family"@en .
+<http://www.wikidata.org/entity/L5357> <http://www.w3.org/2000/01/rdf-schema#label> "team"@en .
+<http://www.wikidata.org/entity/L14976> <http://www.w3.org/2000/01/rdf-schema#label> "mob"@en .
+<http://www.wikidata.org/entity/L58772> <http://www.w3.org/2000/01/rdf-schema#label> "human"@en .
+<http://www.wikidata.org/entity/Q141528168> <http://www.w3.org/2000/01/rdf-schema#label> "The American Heritage Dictionary, 2nd college edition"@en .

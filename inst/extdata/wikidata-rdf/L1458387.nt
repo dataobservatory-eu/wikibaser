@@ -1,0 +1,13 @@
+<http://www.wikidata.org/entity/L1458387> <http://www.w3.org/2000/01/rdf-schema#label> "mens"@nl .
+<http://www.wikidata.org/entity/P5185> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5185> .
+<http://www.wikidata.org/entity/P5402> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5402> .
+<http://www.wikidata.org/entity/P14108> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14108> .
+<http://www.wikidata.org/entity/L1458387> <http://www.wikidata.org/prop/direct/P5185> <http://www.wikidata.org/entity/Q499327> .
+<http://www.wikidata.org/entity/L1458387> <http://www.wikidata.org/prop/direct/P5402> <http://www.wikidata.org/entity/L1458386> .
+<http://www.wikidata.org/entity/L1458387> <http://www.wikidata.org/prop/direct/P14108> "119120" .
+<http://www.wikidata.org/entity/L1458387> <http://www.wikidata.org/prop/direct/P14108> "48211" .
+<http://www.wikidata.org/entity/P5185> <http://www.w3.org/2000/01/rdf-schema#label> "grammatical gender"@en .
+<http://www.wikidata.org/entity/P5402> <http://www.w3.org/2000/01/rdf-schema#label> "homograph lexeme"@en .
+<http://www.wikidata.org/entity/P14108> <http://www.w3.org/2000/01/rdf-schema#label> "Woordenlijst Nederlandse Taal ID"@en .
+<http://www.wikidata.org/entity/Q499327> <http://www.w3.org/2000/01/rdf-schema#label> "masculine"@en .
+<http://www.wikidata.org/entity/L1458386> <http://www.w3.org/2000/01/rdf-schema#label> "mens"@nl .

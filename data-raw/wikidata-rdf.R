@@ -2,7 +2,10 @@ fixture_dir <- "inst/extdata/wikidata-rdf"
 
 dir.create(fixture_dir, recursive = TRUE, showWarnings = FALSE)
 
-ids <- c("Q42", "Q5", "P31", "P279", "L1", "L2")
+ids <- c(
+  "Q42", "Q5", "P31", "P279", "P5137",
+  "L3080", "L625305", "L1458387"
+)
 
 for (id in ids) {
   graph <- wb_get_entity_graph(
@@ -10,16 +13,17 @@ for (id in ids) {
     profile = "entity-wide",
     language_codes = c("en", "hu", "nl")
   )
-
-  path <- file.path(fixture_dir, paste0(id, ".nt.gz"))
-  con <- gzfile(path, open = "wb", compression = 9)
+  
   writeLines(
     enc2utf8(graph),
     con = file.path(fixture_dir, paste0(id, ".nt")),
     useBytes = TRUE
   )
-  close(con)
 }
+
+# Remove obsolete lexeme fixtures and compressed files.
+unlink(file.path(fixture_dir, c("L1.nt", "L2.nt")))
+unlink(list.files(fixture_dir, "\\.nt\\.gz$", full.names = TRUE))
 
 files <- list.files(fixture_dir, full.names = TRUE)
 

@@ -1,0 +1,85 @@
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2000/01/rdf-schema#label> "item for this sense"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2000/01/rdf-schema#label> "jelent\u00E9shez kapcsol\u00F3d\u00F3 elem"@hu .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2000/01/rdf-schema#label> "item for this sense"@en-ca .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2000/01/rdf-schema#label> "item for this sense"@en-gb .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2000/01/rdf-schema#label> "item voor deze betekenis"@nl .
+<http://www.wikidata.org/entity/P5137> <http://schema.org/description> "concept corresponding to this sense of a lexeme. Use only on lexeme senses; do not use on items or properties"@en .
+<http://www.wikidata.org/entity/P5137> <http://schema.org/description> "concept corresponding to this sense of a lexeme. Do not use on items or properties. Avoid using this property until Senses is released"@en-ca .
+<http://www.wikidata.org/entity/P5137> <http://schema.org/description> "concept corresponding to this sense of a lexeme"@en-gb .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "denotes"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "sense"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "means"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "sense item"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "item"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "item of this sense"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "sense has this item"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "sense's main topic"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "sense refers to item"@en .
+<http://www.wikidata.org/entity/P5137> <http://www.w3.org/2004/02/skos/core#altLabel> "denotes"@en-ca .
+<http://www.wikidata.org/entity/P31> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P31> .
+<http://www.wikidata.org/entity/P2302> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2302> .
+<http://www.wikidata.org/entity/P2559> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2559> .
+<http://www.wikidata.org/entity/P3254> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P3254> .
+<http://www.wikidata.org/entity/P5977> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P5977> .
+<http://www.wikidata.org/entity/P1659> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1659> .
+<http://www.wikidata.org/entity/P7087> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P7087> .
+<http://www.wikidata.org/entity/P2668> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P2668> .
+<http://www.wikidata.org/entity/P10787> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P10787> .
+<http://www.wikidata.org/entity/P1629> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P1629> .
+<http://www.wikidata.org/entity/P6104> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P6104> .
+<http://www.wikidata.org/entity/P14892> <http://wikiba.se/ontology#directClaim> <http://www.wikidata.org/prop/direct/P14892> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q54275340> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q52004125> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P2302> <http://www.wikidata.org/entity/Q53869507> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P2559> "Do not use on items or properties."@en .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P3254> <https://www.wikidata.org/wiki/Wikidata:Property_proposal/item_for_this_sense> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P5977> <http://www.wikidata.org/entity/L2046-S1> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P5977> <http://www.wikidata.org/entity/L2521-S1> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P5977> <http://www.wikidata.org/entity/L4647-S1> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P5977> <http://www.wikidata.org/entity/L10151-S1> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P5977> <http://www.wikidata.org/entity/L3360-S1> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P6084> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P6271> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P6254> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P6072> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P5980> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P9970> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P9971> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1659> <http://www.wikidata.org/entity/P7018> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P7087> <http://www.wikidata.org/entity/Q68343150> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P2668> <http://www.wikidata.org/entity/Q24025284> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P10787> "P796" .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P1629> <http://www.wikidata.org/entity/Q16222597> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P6104> <http://www.wikidata.org/entity/Q51955175> .
+<http://www.wikidata.org/entity/P5137> <http://www.wikidata.org/prop/direct/P14892> "hasMeaning" .
+<http://www.wikidata.org/entity/P31> <http://www.w3.org/2000/01/rdf-schema#label> "instance of"@en .
+<http://www.wikidata.org/entity/P2302> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property constraint"@en .
+<http://www.wikidata.org/entity/P2559> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata usage instructions"@en .
+<http://www.wikidata.org/entity/P3254> <http://www.w3.org/2000/01/rdf-schema#label> "property proposal discussion"@en .
+<http://www.wikidata.org/entity/P5977> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property example for senses"@en .
+<http://www.wikidata.org/entity/P1659> <http://www.w3.org/2000/01/rdf-schema#label> "related Wikidata property"@en .
+<http://www.wikidata.org/entity/P7087> <http://www.w3.org/2000/01/rdf-schema#label> "inverse label item"@en .
+<http://www.wikidata.org/entity/P2668> <http://www.w3.org/2000/01/rdf-schema#label> "stability of property value"@en .
+<http://www.wikidata.org/entity/P10787> <http://www.w3.org/2000/01/rdf-schema#label> "FactGrid property ID"@en .
+<http://www.wikidata.org/entity/P1629> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata item of this property"@en .
+<http://www.wikidata.org/entity/P6104> <http://www.w3.org/2000/01/rdf-schema#label> "maintained by WikiProject"@en .
+<http://www.wikidata.org/entity/P14892> <http://www.w3.org/2000/01/rdf-schema#label> "\u200EGOLD linguistic concept ID"@en .
+<http://www.wikidata.org/entity/Q54275340> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata property for lexicographic senses"@en .
+<http://www.wikidata.org/entity/Q52004125> <http://www.w3.org/2000/01/rdf-schema#label> "allowed-entity-types constraint"@en .
+<http://www.wikidata.org/entity/Q53869507> <http://www.w3.org/2000/01/rdf-schema#label> "property scope constraint"@en .
+<http://www.wikidata.org/entity/L2046-S1> <http://www.w3.org/2000/01/rdf-schema#label> "film"@en .
+<http://www.wikidata.org/entity/L4647-S1> <http://www.w3.org/2000/01/rdf-schema#label> "change in position of an object over time"@en .
+<http://www.wikidata.org/entity/L10151-S1> <http://www.w3.org/2000/01/rdf-schema#label> "quality of being perceived as attractive or pleasing"@en .
+<http://www.wikidata.org/entity/L3360-S1> <http://www.w3.org/2000/01/rdf-schema#label> "of quality that is pleasing to human senses"@en .
+<http://www.wikidata.org/entity/P6084> <http://www.w3.org/2000/01/rdf-schema#label> "location of sense usage"@en .
+<http://www.wikidata.org/entity/P6271> <http://www.w3.org/2000/01/rdf-schema#label> "demonym of"@en .
+<http://www.wikidata.org/entity/P6254> <http://www.w3.org/2000/01/rdf-schema#label> "subject lexeme"@en .
+<http://www.wikidata.org/entity/P6072> <http://www.w3.org/2000/01/rdf-schema#label> "subject sense"@en .
+<http://www.wikidata.org/entity/P5980> <http://www.w3.org/2000/01/rdf-schema#label> "object sense"@en .
+<http://www.wikidata.org/entity/P9970> <http://www.w3.org/2000/01/rdf-schema#label> "predicate for"@en .
+<http://www.wikidata.org/entity/P9971> <http://www.w3.org/2000/01/rdf-schema#label> "has semantic argument"@en .
+<http://www.wikidata.org/entity/P7018> <http://www.w3.org/2000/01/rdf-schema#label> "lexeme sense"@en .
+<http://www.wikidata.org/entity/Q68343150> <http://www.w3.org/2000/01/rdf-schema#label> "sense for this item"@en .
+<http://www.wikidata.org/entity/Q24025284> <http://www.w3.org/2000/01/rdf-schema#label> "sometimes changes"@en .
+<http://www.wikidata.org/entity/Q16222597> <http://www.w3.org/2000/01/rdf-schema#label> "Wikidata item"@en .
+<http://www.wikidata.org/entity/Q51955175> <http://www.w3.org/2000/01/rdf-schema#label> "lexicographical data in Wikidata"@en .
